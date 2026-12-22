@@ -1,0 +1,974 @@
+{
+  "ae": {
+    "name": "A&E",
+    "logo": "https://superflixapi.my/img/ae.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/910bc36efdcfddf805b9279a7ec24f30/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "adultswim": {
+    "name": "Adult Swim",
+    "logo": "https://superflixapi.my/img/adultswim.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/8db2c99028a58d4343659ee0953a17a6/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "amc": {
+    "name": "amc",
+    "logo": "https://superflixapi.my/img/amc.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/a4e81bbd5d589321b79c1e90b315e929/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "animalplanet": {
+    "name": "Animal Planet",
+    "logo": "https://superflixapi.my/img/animalplanet.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/060c82eedb4878fc5cf7c33f7320713b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "arte1": {
+    "name": "Arte1",
+    "logo": "https://superflixapi.my/img/arte1.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/37f8d3990b6170b49d2be706951eb22a/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "axn": {
+    "name": "AXN",
+    "logo": "https://superflixapi.my/img/axn.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/0b8f4b559164d1c7383bfed423581c14/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "bandnews": {
+    "name": "Band News",
+    "logo": "https://superflixapi.my/img/bandnews.png",
+    "category": "Notícias",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/f18c3608ecbb1af9f0e5677dd7427834/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "bandsp": {
+    "name": "Band SP",
+    "logo": "https://superflixapi.my/img/bandsp.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/2331010b5bf35b8eb0cc9a6f354f0dbd/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "bandsports": {
+    "name": "Band Sports",
+    "logo": "https://superflixapi.my/img/bandsports.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7ddeee3a8992bb63837d1d1736301c9c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "bis": {
+    "name": "Bis",
+    "logo": "https://superflixapi.my/img/bis.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/d40d179389ab4400677312892836e071/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "canalgoat": {
+    "name": "Canal Goat",
+    "logo": "https://superflixapi.my/img/canalgoat.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/438.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "cartoonito": {
+    "name": "Cartoonito",
+    "logo": "https://superflixapi.my/img/cartoonito.png",
+    "category": "Infantil",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/ab70dda202a02da5c7ab6c5fc421214b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "cartoonnetwork": {
+    "name": "Cartoon Network",
+    "logo": "https://superflixapi.my/img/cartoonnetwork.png",
+    "category": "Infantil",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/3c4951926c2d095b3a1ee3b5c2251889/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "cazetv": {
+    "name": "Cazé TV",
+    "logo": "https://superflixapi.my/img/cazetv.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/406.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "cinemax": {
+    "name": "Cinemax",
+    "logo": "https://superflixapi.my/img/cinemax.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/154d35343d1cfe866b1a1f1e86aff4b4/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "cnnbrasil": {
+    "name": "CNN Brasil",
+    "logo": "https://superflixapi.my/img/cnnbrasil.png",
+    "category": "Notícias",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/016f4492718cad6f21c4a976a2b77984/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "combate": {
+    "name": "Combate",
+    "logo": "https://superflixapi.my/img/combate.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/2894517b8ac680bd264bc81a1eeb5e3c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "curta": {
+    "name": "Curta!",
+    "logo": "https://superflixapi.my/img/curta.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/6b35ff6013efbac2b699e6423b48a446/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "discoverychannel": {
+    "name": "Discovery Channel",
+    "logo": "https://superflixapi.my/img/discoverychannel.png",
+    "category": "Variedades",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/206.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "discoveryheh": {
+    "name": "Discovery Home & Health",
+    "logo": "https://superflixapi.my/img/discoveryheh.png",
+    "category": "Variedades",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/209.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "discoveryid": {
+    "name": "Discovery ID",
+    "logo": "https://superflixapi.my/img/discoveryid.png",
+    "category": "Documentários",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/27063f1b37fc2ea73bf8169c17eb6bb1/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "discoverykids": {
+    "name": "Discovery Kids",
+    "logo": "https://superflixapi.my/img/discoverykids.png",
+    "category": "Infantil",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/9ee59242e43d4b20ca2e495a9ceadbad/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "discoveryscience": {
+    "name": "Discovery Science",
+    "logo": "https://superflixapi.my/img/discoveryscience.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/13c6df492fd31dea8a207909763a845b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "discoveryturbo": {
+    "name": "Discovery Turbo",
+    "logo": "https://superflixapi.my/img/discoveryturbo.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/28c8417777feaf5271e20dd083458718/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "discoveryworld": {
+    "name": "Discovery World",
+    "logo": "https://superflixapi.my/img/discoveryworld.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/4986a31729c7f863f4f56590305ae5c5/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "disneyplus1": {
+    "name": "Disney +",
+    "logo": "https://superflixapi.my/img/disneyplus1.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/71229c9f19327ac91a9d61d7809ac850/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn": {
+    "name": "ESPN",
+    "logo": "https://superflixapi.my/img/espn.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/358afed50881d0990364f8d3be19bc08/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn2": {
+    "name": "ESPN 2",
+    "logo": "https://superflixapi.my/img/espn2.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/b61681e548ddf0667c16371ffaa0c916/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn3": {
+    "name": "ESPN 3",
+    "logo": "https://superflixapi.my/img/espn3.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/39dd78beb642f1b076ed36d2bd592e6b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn4": {
+    "name": "ESPN 4",
+    "logo": "https://superflixapi.my/img/espn4.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/76e49df1e4d97a098526cfbd6d50f68a/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn5": {
+    "name": "ESPN 5",
+    "logo": "https://superflixapi.my/img/espn5.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/e42ed913df34dfbd8e86a1e69d6d4224/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "espn6": {
+    "name": "ESPN 6",
+    "logo": "https://superflixapi.my/img/espn6.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/c1fa2a150cb01e068a4de0dca2e48a8f/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "foodnetwork": {
+    "name": "Food Network",
+    "logo": "https://superflixapi.my/img/foodnetwork.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/eefde2d4b57301959e943bf0962bff2a/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "getv": {
+    "name": "GeTV",
+    "logo": "https://superflixapi.my/img/getv.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/484a1549413cddbe5e3fa1d74154501c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globoam": {
+    "name": "Globo AM",
+    "logo": "https://superflixapi.my/img/globoam.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/dcc6d00237b5cc078a36f4b500617d69/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globoba": {
+    "name": "Globo BA",
+    "logo": "https://superflixapi.my/img/globoba.png",
+    "category": "Canais Abertos",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/506.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "globodf": {
+    "name": "Globo DF",
+    "logo": "https://superflixapi.my/img/globodf.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/fb9b07b6f7aa75b335fba5a71b1e3a9f/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globogo": {
+    "name": "Globo GO",
+    "logo": "https://superflixapi.my/img/globogo.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/77b95d24cf1e057b1bda4123071f7a24/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globomg": {
+    "name": "Globo MG",
+    "logo": "https://superflixapi.my/img/globomg.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/974a682743ed7e79cf4d504d787485b4/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globonews": {
+    "name": "Globo News",
+    "logo": "https://superflixapi.my/img/globonews.png",
+    "category": "Notícias",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/faaa9facccb30e0f29a15995f5c95d4e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globorj": {
+    "name": "Globo RJ",
+    "logo": "https://superflixapi.my/img/globorj.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/ab7d83a278d53111638333b7363cdf5f/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globors": {
+    "name": "Globo RS",
+    "logo": "https://superflixapi.my/img/globors.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/f65ed5584523a0071b72d77051ac4377/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "globosp": {
+    "name": "Globo SP",
+    "logo": "https://superflixapi.my/img/globosp.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/1303bf92f15651a96bfcc28b72405063/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "gloob": {
+    "name": "Gloob",
+    "logo": "https://superflixapi.my/img/gloob.png",
+    "category": "Infantil",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/71fe6d2802020051b6f210d3f359957e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "gloobinho": {
+    "name": "Gloobinho",
+    "logo": "https://superflixapi.my/img/gloobinho.png",
+    "category": "Infantil",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/302.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "gnt": {
+    "name": "GNT",
+    "logo": "https://superflixapi.my/img/gnt.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/07a12804bde0f43df401cf268decde3c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbo": {
+    "name": "HBO",
+    "logo": "https://superflixapi.my/img/hbo.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/c8dd28b6ba78744ed70872a4b207e5a3/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbo2": {
+    "name": "HBO 2",
+    "logo": "https://superflixapi.my/img/hbo2.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/9f3e67700f4b75b58b1aa671f56d8892/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbofamily": {
+    "name": "HBO Family",
+    "logo": "https://superflixapi.my/img/hbofamily.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7d981f5c45dfbd53f4483aba5cd9597e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbomundi": {
+    "name": "HBO Mundi",
+    "logo": "https://superflixapi.my/img/hbomundi.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/6122e833b861dffabd883e3d90bf0560/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hboplus": {
+    "name": "HBO Plus",
+    "logo": "https://superflixapi.my/img/hboplus.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/1c354cf5107f2d2cb35475e71ca1cd57/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbopop": {
+    "name": "HBO Pop",
+    "logo": "https://superflixapi.my/img/hbopop.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/4f3016429b8704633e259c4fb94f41db/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hbosignature": {
+    "name": "HBO Signature",
+    "logo": "https://superflixapi.my/img/hbosignature.png",
+    "category": "Séries",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/175.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "hboxtreme": {
+    "name": "HBO Xtreme",
+    "logo": "https://superflixapi.my/img/hboxtreme.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/6824ef1758e4c811ff2df5fda346f4f1/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "hgtv": {
+    "name": "HGTV",
+    "logo": "https://superflixapi.my/img/hgtv.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/2831e37248622e194e70cd8ba828e6f4/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "history": {
+    "name": "History",
+    "logo": "https://superflixapi.my/img/history.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/a1f4012b797a80f3a116ff7f3b8f7e6c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "history2": {
+    "name": "History 2",
+    "logo": "https://superflixapi.my/img/history2.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/c49f8c230de0031458d4257b74f82051/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "jovempannews": {
+    "name": "Jovem Pan News",
+    "logo": "https://superflixapi.my/img/jovempannews.png",
+    "category": "Notícias",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/659.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "max1": {
+    "name": "Max",
+    "logo": "https://superflixapi.my/img/max1.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/fc08880f7691346f376c68f42b2f8b19/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "max2": {
+    "name": "Max 2",
+    "logo": "https://superflixapi.my/img/max2.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/2e1c38bcb183df0a27f1c81f091b8fee/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "max3": {
+    "name": "Max 3",
+    "logo": "https://superflixapi.my/img/max3.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/0163991a23dd9a294c44fd35f7312607/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "max4": {
+    "name": "Max 4",
+    "logo": "https://superflixapi.my/img/max4.png",
+    "category": "Geral",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/3bcaf5efdb1210de86aac750054b34d8/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "max5": {
+    "name": "Max 5",
+    "logo": "https://superflixapi.my/img/max5.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/4ca61d3eb5f176cb1b99722036cec249/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "megapix": {
+    "name": "Megapix",
+    "logo": "https://superflixapi.my/img/megapix.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/8e0775a6bc33f2346c1dc3147480c19f/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "mtv": {
+    "name": "MTV",
+    "logo": "https://superflixapi.my/img/mtv.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7480f7ffdf9447a137330cd9d71edef3/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "multishow": {
+    "name": "Multishow",
+    "logo": "https://superflixapi.my/img/multishow.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/b7f8e1d620581150a3407d1121398073/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "nbatv": {
+    "name": "NBA TV",
+    "logo": "https://superflixapi.my/img/nbatv.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/422.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "nsports": {
+    "name": "N Sports",
+    "logo": "https://superflixapi.my/img/nsports.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/403.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "premiere": {
+    "name": "Premiere 1",
+    "logo": "https://superflixapi.my/img/premiere.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/d0148ab2cc8c7e2705819802fb8d6582/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-2": {
+    "name": "Premiere 2",
+    "logo": "https://superflixapi.my/img/premiere-2.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/92ba9d39d43e214fdce6813a8c09af23/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-3": {
+    "name": "Premiere 3",
+    "logo": "https://superflixapi.my/img/premiere-3.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/272e372007ec01a18d719e3ea70a718d/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-4": {
+    "name": "Premiere 4",
+    "logo": "https://superflixapi.my/img/premiere-4.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/ce7de8da08d7cecf6339346761ed0b47/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-5": {
+    "name": "Premiere 5",
+    "logo": "https://superflixapi.my/img/premiere-5.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/356ef0022c7463eb501d8619c977d73c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-6": {
+    "name": "Premiere 6",
+    "logo": "https://superflixapi.my/img/premiere-6.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/e6c2e3c53b0bb9ba3b76d896ae32a114/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "premiere-7": {
+    "name": "Premiere 7",
+    "logo": "https://superflixapi.my/img/premiere-7.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/372.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "premiere-8": {
+    "name": "Premiere 8",
+    "logo": "https://superflixapi.my/img/premiere-8.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/375.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "primevideo": {
+    "name": "Prime Video",
+    "logo": "https://superflixapi.my/img/primevideo.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/3d4112449ad0e289c51522e091c93db6/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "primevideo2": {
+    "name": "Prime Video 2",
+    "logo": "https://superflixapi.my/img/primevideo2.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/0f6b08158db33916e22b1feedde5b97c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "recordnews": {
+    "name": "Record News",
+    "logo": "https://superflixapi.my/img/recordnews.png",
+    "category": "Notícias",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/d4e62570e78a17edeaed033c1f7ab07e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "recordsp": {
+    "name": "Record SP",
+    "logo": "https://superflixapi.my/img/recordsp.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/d12f905181cec8da902a974321a7578c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "redetv": {
+    "name": "RedeTV",
+    "logo": "https://superflixapi.my/img/redetv.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7caadf671070c43c204d7d9512703c4e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "redevida": {
+    "name": "Rede Vida",
+    "logo": "https://superflixapi.my/img/redevida.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/b1d8f30688d4761d3c66ded773668a44/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sbt": {
+    "name": "SBT",
+    "logo": "https://superflixapi.my/img/sbt.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/18321eb2765de2555136af6dc9292ffc/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sony": {
+    "name": "Sony",
+    "logo": "https://superflixapi.my/img/sony.png",
+    "category": "Variedades",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/93.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "space": {
+    "name": "Space",
+    "logo": "https://superflixapi.my/img/space.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/37bc59420e9459deeaa18616df288523/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sportv": {
+    "name": "SporTV",
+    "logo": "https://superflixapi.my/img/sportv.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7a079ee788c7646681b8a2618fcb702b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sportv2": {
+    "name": "SporTV 2",
+    "logo": "https://superflixapi.my/img/sportv2.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/a10835b2492ffd91d54856cbe1badcb1/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sportv3": {
+    "name": "SporTV 3",
+    "logo": "https://superflixapi.my/img/sportv3.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/8c9152dca0009ebd7e5a0d4299008a37/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "sportv4": {
+    "name": "SporTV 4",
+    "logo": "https://superflixapi.my/img/sportv4.png",
+    "category": "Esportes",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/327.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "sportynet": {
+    "name": "SportyNet",
+    "logo": "https://superflixapi.my/img/sportynet.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/70504af579d6d8538dd7d2f563cae8e5/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "studiouniversal": {
+    "name": "Studio Universal",
+    "logo": "https://superflixapi.my/img/studiouniversal.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/119b989b19c1115da3e774850afcece7/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tcm": {
+    "name": "TCM",
+    "logo": "https://superflixapi.my/img/tcm.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/4dc8fccfc160baa64a938cc1745eb764/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecineaction": {
+    "name": "Telecine Action",
+    "logo": "https://superflixapi.my/img/telecineaction.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/4548076a3643bdfe2cf518b751bf11f1/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecinecult": {
+    "name": "Telecine Cult",
+    "logo": "https://superflixapi.my/img/telecinecult.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/a3a2bbc1d4b0075a187d4422ef61512b/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecinefun": {
+    "name": "Telecine Fun",
+    "logo": "https://superflixapi.my/img/telecinefun.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/32c6cc47de0696f2677c4d5c4fada332/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecinepipoca": {
+    "name": "Telecine Pipoca",
+    "logo": "https://superflixapi.my/img/telecinepipoca.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/7b5a877cb10776c62ca629644e8b81fb/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecinepremium": {
+    "name": "Telecine Premium",
+    "logo": "https://superflixapi.my/img/telecinepremium.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/672f1e886f11ee37e1078d90cf57330e/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "telecinetouch": {
+    "name": "Telecine Touch",
+    "logo": "https://superflixapi.my/img/telecinetouch.png",
+    "category": "Filmes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/9ef6057f18049e2c4a10d924731a18b4/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tlc": {
+    "name": "TLC",
+    "logo": "https://superflixapi.my/img/tlc.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/f714477693257605fecb1df6e1e2ae0c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tnt": {
+    "name": "TNT",
+    "logo": "https://superflixapi.my/img/tnt.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/dda1aaa2b7f4cc545c0eced107826840/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tntnovelas": {
+    "name": "TNT Novelas",
+    "logo": "https://superflixapi.my/img/tntnovelas.png",
+    "category": "Variedades",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/88e5b1b0c282d887bc461aafde9dbc91/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tntseries": {
+    "name": "TNT Series",
+    "logo": "https://superflixapi.my/img/tntseries.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/8960c628bbc68a178dc0b30222f51590/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "tvcultura": {
+    "name": "TV Cultura",
+    "logo": "https://superflixapi.my/img/tvcultura.png",
+    "category": "Infantil",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/613.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "tvpaieterno": {
+    "name": "TV Pai Eterno",
+    "logo": "https://superflixapi.my/img/tvpaieterno.png",
+    "category": "Canais Abertos",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/e753399277a6c7d507366652d3ed4352/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "ufcfightpass": {
+    "name": "UFC Fight Pass",
+    "logo": "https://superflixapi.my/img/ufcfightpass.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/0030bda224b2b5b0674cea085206361c/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "universaltv": {
+    "name": "Universal TV",
+    "logo": "https://superflixapi.my/img/universaltv.png",
+    "category": "Séries",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/ddb281aa8eb4c97df0aa871e40adf5b4/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  },
+  "warner": {
+    "name": "Warner",
+    "logo": "https://superflixapi.my/img/warner.png",
+    "category": "Séries",
+    "url": "http://rfc-infinite.top/live/91098174/vGBc4fp/136.m3u8",
+    "provider": "Servidor Principal HD",
+    "falhas": 1,
+    "visto_em": 1797951352
+  },
+  "xsports": {
+    "name": "XSports",
+    "logo": "https://superflixapi.my/img/xsports.png",
+    "category": "Esportes",
+    "url": "https://d1411f1cc486d354cbd5ded4c274b62e.sv-nl-07-cloudfront-net.lat/stream/609664e1d92c55b72a6243e38119f730/error.txt",
+    "provider": "EmbedTV HD",
+    "falhas": 0,
+    "visto_em": 1797951352
+  }
+}
