@@ -26,14 +26,18 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Dependencia (AES-GCM)
-        run: python -m pip install --quiet cryptography
+      - name: Dependencias (AES-GCM, ffmpeg/ffprobe)
+        run: |
+          python -m pip install --quiet cryptography
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Gerar lista de filmes (VOD) BRFLIX
         env:
           BRFLIX_AUDIO: dublado
           VALIDAR_STREAMS: '1'
-          # Em GitHub Actions (fora do Brasil) a resolucao de stream e bloqueada.
+          VALIDAR_PROFUNDO: '1'
+          # Em GitHub Actions (fora do Brasil) os resolvedores do site respondem 403;
+          # o gerador usa automaticamente a API publica FenixFlix (funciona de qualquer pais).
           # Se tiver um proxy brasileiro, cadastre o secret BRFLIX_PROXY (http://...).
           BRFLIX_PROXY: ${{ secrets.BRFLIX_PROXY }}
         run: python gerar_m3u.py
@@ -48,7 +52,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add playlists/comandoplay.m3u playlists/brflix_canais.m3u estado_filmes.json estado_canais.json
+          git add playlists/brflix.m3u playlists/brflix_canais.m3u estado_filmes.json estado_canais.json relatorio_filmes.txt
           if git diff --cached --quiet; then
             echo "Sem mudancas."
             exit 0
