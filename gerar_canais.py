@@ -50,7 +50,7 @@ def dbg(m):
 
 
 def get_channels():
-    st, body = g.http_get(BASE_URL + "/api/live/channels")
+    st, _hdrs, body = g.http_get(BASE_URL + "/api/live/channels")
     if st != 200:
         log("[erro] /api/live/channels HTTP %s" % st)
         return []
@@ -64,7 +64,7 @@ def get_channels():
 
 def resolver_canal(ch):
     cid = ch.get("id")
-    st, body = g.http_get("%s/api/live/resolve/%s" % (BASE_URL, urllib.parse.quote(str(cid))),
+    st, _hdrs, body = g.http_get("%s/api/live/resolve/%s" % (BASE_URL, urllib.parse.quote(str(cid))),
                           extra_headers={"X-Brflix-Enc": "1"})
     if st != 200:
         dbg("canal %s HTTP %s" % (cid, st))
@@ -208,7 +208,7 @@ def stream_ok_canal(url):
     """Confere se o link responde um manifesto/segmento valido."""
     if not url:
         return False
-    st, body = g.http_get(url, timeout=20)
+    st, _hdrs, body = g.http_get(url, timeout=20, site=False, limit=2048)
     if st != 200 or not body:
         return False
     head = body[:500].lstrip().lower()

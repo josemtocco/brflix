@@ -38,7 +38,7 @@ set "BRFLIX_PROXY="
 REM === Log detalhado (0/1) ===
 set "BRFLIX_DEBUG=0"
 
-echo Gerando lista de FILMES (VOD)...
+echo Gerando lista de FILMES (VOD) - BRFLIX...
 echo.
 %PY% "%~dp0gerar_m3u.py"
 
@@ -48,7 +48,7 @@ echo.
 %PY% "%~dp0gerar_canais.py"
 
 echo.
-if exist "%~dp0playlists\comandoplay.m3u" echo Filmes: %~dp0playlists\comandoplay.m3u
+if exist "%~dp0playlists\brflix.m3u" echo Filmes: %~dp0playlists\brflix.m3u
 if exist "%~dp0playlists\brflix_canais.m3u" echo Canais: %~dp0playlists\brflix_canais.m3u
 echo.
 echo No SS IPTV: tamanho dos blocos = Medio (a lista ja traz #EXTSIZE:medium)

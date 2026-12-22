@@ -1,97 +1,101 @@
-# Listas M3U BRFLIX (Filmes VOD + Canais ao vivo) para o SS IPTV
+# BRFLIX M3U — Filmes e Canais para SS IPTV
 
-Projeto de geração automática de playlists a partir do site **BRFLIX**.
-
-**Fonte principal (filmes):** https://brflix.lat/#/
-**Fonte (canais ao vivo):** https://brflix.lat (aba Canais do app)
-
----
-
-## O que o projeto entrega
+Projeto que gera listas M3U a partir do portal **https://brflix.lat/#/**:
 
 | Arquivo | Conteúdo |
-|---------|----------|
-| `playlists/comandoplay.m3u` | **Filmes (VOD)** — catálogo do brflix.lat, agrupado por gênero |
-| `playlists/brflix_canais.m3u` | **Canais ao vivo** do brflix.lat (categorias do site) |
-| `estado_filmes.json` / `estado_canais.json` | Estado persistente (links, falhas, última visualização) |
+|---|---|
+| `playlists/brflix.m3u` | **Filmes (VOD)** — catálogo do site (559 títulos), por gênero |
+| `playlists/brflix_canais.m3u` | **Canais ao vivo** (108 canais sintonizáveis, 9 categorias) |
+| `estado_filmes.json` / `estado_canais.json` | Estado persistente (link atual, falhas, data) |
+| `relatorio_filmes.txt` | Relatório da última execução (para diagnóstico) |
 
-Atributos SS IPTV incluídos: `content-type="video"` e `#EXTSIZE:medium`.
-Cada filme traz `tvg-logo` (pôster), `group-title` (gênero) e duração (`#EXTINF:<segundos>` → barra de progresso e tempo).
-A regra de remoção é a mesma do projeto anterior: **3 atualizações seguidas com falha**.
+Atualização automática a cada **6 horas** pelo GitHub Actions.
 
-### Como a coleta funciona (brflix.lat)
+## Como os filmes são resolvidos (novo)
 
-- **Catálogo de filmes**: `https://brflix.lat/tmdb-cached/discover/movie` (páginas 1–30, mesmos filtros do site: `vote_count.gte=20`, sem conteúdo adulto, somente `_brflix_status = available`).
-- **Detalhes**: `/tmdb-cached/movie/{id}` (duração, gêneros, ano) e `/tmdb-cached/movie/{id}/external_ids` (IMDb).
-- **Links de stream**: resolvedores do próprio BRFLIX (`/best-stream-resolve`, `/zeus-resolve`, `/redeflix-resolve`, `/bscine-resolve`, `/pomfy-resolve`…), com resposta criptografada (AES-256-GCM) descriptografada pelo script.
-- **Canais ao vivo**: `/api/live/channels` + `/api/live/resolve/<id>` (mesma criptografia).
+O catálogo vem de `/tmdb-cached/discover/movie` (páginas 1–30, **todas** as
+disponíveis; o site entrega ~20 itens por página).
 
-> **Importante (geo):** os resolvedores de **filmes** do BRFLIX respondem **403 fora do Brasil**.
-> Rode o `gerar_m3u.py` **no Brasil** (ou com um proxy brasileiro em `BRFLIX_PROXY`).
-> Quando isso acontece o script **não altera** a lista/estado anteriores (proteção).
-> A lista de **canais ao vivo funciona de qualquer país** (inclusive GitHub Actions).
+Para cada filme o gerador monta uma lista de links candidatos, por ordem:
 
----
+1. **Resolvedores do próprio BRFLIX** — `/best-stream-resolve`, `/zeus-resolve`,
+   `/redeflix-resolve`, `/bscine-resolve`, `/pomfy-resolve`,
+   `/froststream-resolve`, `/fenixflix-resolve` (funcionam no Brasil).
+2. **API pública FenixFlix** — `https://fenixflix.fenixhub.online/stream/movie/<imdb>.json`
+   (lista de fontes com resolução e áudio; funciona de qualquer país).
 
-## Como usar no Windows (Brasil)
+O primeiro candidato é escolhido pelo ranque (áudio dublado → HLS/MP4 → 1080p
+→ 720p) e fica guardado com **4 links alternativos** para troca automática se o
+principal parar de responder.
 
-1. Instale Python 3 (marque *Add to PATH*).
-2. Extraia o zip em qualquer pasta.
-3. Dê dois cliques em `rodar_no_brasil.bat`.
-4. As listas saem em `playlists\comandoplay.m3u` e `playlists\brflix_canais.m3u`.
+### Teste dos links (sem tomar bloqueio)
 
-Na primeira execução o script instala a dependência `cryptography` automaticamente (para descriptografar as respostas do BRFLIX).
+* O teste é feito com `Range GET` nos primeiros bytes (aceita MP4 `ftyp`,
+  HLS `#EXTM3U`, TS; rejeita página HTML/erro).
+* Para não disparar o bloqueio anti-abuso do servidor de streaming, o teste é
+  **lento e limitado**: 1 link por vez com ~0,9 s de intervalo e no máximo
+  **40 links por rodada** (`BRFLIX_VALIDAR_MAX`). Os demais entram sem teste
+  (cada rodada testa os próximos).
+* Se o servidor responder "suspenso anti-ataque"/403, a validação é adiada e
+  **ninguém é penalizado** naquela rodada.
+* Um filme só sai da lista depois de **3 atualizações consecutivas com falha**
+  (regra `MAX_FALHAS = 3`).
 
----
+## Como usar
 
-## Como colocar no GitHub
-
-1. Suba estes arquivos para um repositório (privado).
-2. **Settings → Actions → General → Workflow permissions** → *Read and write*.
-3. Opcional: **Settings → Secrets → `BRFLIX_PROXY`** = um proxy/IP brasileiro (`http://user:pass@host:port`) para a resolução de filmes funcionar no GitHub Actions.
-4. O workflow `.github/workflows/update.yml` roda a cada 6 horas (e pode ser disparado manualmente).
-
-URLs das listas:
+### no Windows (Brasil)
 
 ```
-https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/playlists/comandoplay.m3u
+rodar_no_brasil.bat
+```
+
+Gera/atualiza as duas listas em `playlists\`. O log completo fica em
+`relatorio_filmes.txt`.
+
+### no GitHub
+
+Suba o projeto no repositório. O workflow `.github/workflows/update.yml` roda a
+cada 6 horas, gera as listas, testa e faz commit.
+
+Opção: `Settings → Secrets → BRFLIX_PROXY` com um proxy brasileiro (`http://...`)
+para que os resolvedores do BRFLIX também funcionem nas execuções do GitHub.
+
+### no SS IPTV
+
+Adicione as URLs:
+
+```
+https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/playlists/brflix.m3u
 https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/playlists/brflix_canais.m3u
 ```
 
-No SS IPTV: ao adicionar a playlist, escolha tamanho de blocos **Médio** (a lista também já inclui `#EXTSIZE:medium`).
-Depois de atualizar a lista, remova e adicione de novo a playlist para limpar o cache do app.
+Tamanho dos blocos: **Médio** (as listas já trazem `#EXTSIZE:medium`).
 
----
+## Variáveis de ambiente (`gerar_m3u.py`)
 
-## Variáveis de ambiente
-
-| Variável | Uso |
-|----------|-----|
-| `BRFLIX_AUDIO` | `dublado` (padrão, como no site) ou `legendado` |
-| `BRFLIX_PAGINAS` | limite de páginas do catálogo de filmes (padrão 30) |
-| `BRFLIX_PROXY` | proxy brasileiro opcional (`http://host:porta`) |
-| `BRFLIX_LIMITE` | limita nº de canais (só para teste) |
-| `VALIDAR_STREAMS` | `1` (padrão) valida os links por HTTP |
-| `BRFLIX_DEBUG` | `1` para log detalhado |
-
----
+| Variável | Padrão | Função |
+|---|---|---|
+| `BRFLIX_AUDIO` | `dublado` | `dublado` ou `legendado` |
+| `BRFLIX_PAGINAS` | todas | Limite de páginas do catálogo |
+| `BRFLIX_LIMITE` | 0 | Processa só os N primeiros filmes (teste) |
+| `BRFLIX_VALIDAR_MAX` | 40 | Máx. de links testados por rodada |
+| `BRFLIX_WORKERS` | 6 | Paralelismo na resolução |
+| `BRFLIX_SEM_BRFLIX` | 0 | Usa só FenixFlix |
+| `BRFLIX_PROXY` | — | Proxy brasileiro opcional |
+| `VALIDAR_STREAMS` | 1 | 0 desliga o teste de links |
+| `BRFLIX_DEBUG` | 0 | Log detalhado |
 
 ## Estrutura
 
 ```
-comandoplay/
-├── gerar_m3u.py          # filme VOD (brflix.lat)
-├── gerar_canais.py       # canais ao vivo (brflix.lat)
+brflix/
+├── gerar_m3u.py          # filmes (VOD)
+├── gerar_canais.py       # canais ao vivo
+├── rodar_no_brasil.bat
 ├── estado_filmes.json
 ├── estado_canais.json
 ├── playlists/
-│   ├── comandoplay.m3u
+│   ├── brflix.m3u
 │   └── brflix_canais.m3u
-├── rodar_no_brasil.bat
-├── .github/workflows/update.yml
-└── README.md
+└── .github/workflows/update.yml
 ```
-
----
-
-Uso pessoal. Conteúdo e streams pertencem ao BRFLIX.
