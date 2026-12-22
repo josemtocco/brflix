@@ -3,8 +3,8 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 10 filmes.
-Generos carregados: 19
+Estado anterior: 100 filmes.
+Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
   tentando variante de query 2...
@@ -13,16 +13,16 @@ Generos carregados: 19
 Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=0 -> total 50
   cinemeta skip=50 -> total 100
-  cinemeta skip=100 -> total 150
-  cinemeta skip=150 -> total 200
-  cinemeta skip=200 -> total 247
-  cinemeta skip=250 -> total 293
-  cinemeta skip=300 -> total 341
-  cinemeta skip=350 -> total 391
-  cinemeta skip=400 -> total 441
-  cinemeta skip=450 -> total 491
-  cinemeta skip=500 -> total 539
-  cinemeta skip=550 -> total 589
+  cinemeta skip=100 -> total 148
+  cinemeta skip=150 -> total 198
+  cinemeta skip=200 -> total 244
+  cinemeta skip=250 -> total 290
+  cinemeta skip=300 -> total 338
+  cinemeta skip=350 -> total 388
+  cinemeta skip=400 -> total 438
+  cinemeta skip=450 -> total 488
+  cinemeta skip=500 -> total 536
+  cinemeta skip=550 -> total 586
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,67 +31,75 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 10
-Resolvendo streams de 590 filmes (audio: dublado)...
+Links reaproveitados do estado: 99
+Resolvendo streams de 501 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/590 (com link: 21)
-  ... 50/590 (com link: 27)
-  ... 75/590 (com link: 29)
-  ... 100/590 (com link: 33)
-  ... 125/590 (com link: 37)
-  ... 150/590 (com link: 40)
-  ... 175/590 (com link: 41)
-  ... 200/590 (com link: 42)
-  ... 225/590 (com link: 42)
-  ... 250/590 (com link: 45)
-  ... 275/590 (com link: 51)
-  ... 300/590 (com link: 60)
-  ... 325/590 (com link: 60)
-  ... 350/590 (com link: 62)
-  ... 375/590 (com link: 62)
-  ... 400/590 (com link: 67)
-  ... 425/590 (com link: 69)
-  ... 450/590 (com link: 70)
-  ... 475/590 (com link: 72)
-  ... 500/590 (com link: 73)
-  ... 525/590 (com link: 75)
-  ... 550/590 (com link: 88)
-  ... 575/590 (com link: 90)
-  ... 590/590 (com link: 90)
-Filmes com link escolhido: 90 / 590  (fontes: {'fenix': 90})
+  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (12) -> sigo apenas com FenixFlix nesta execucao.
+  ... 25/501 (com link: 25)
+  ... 50/501 (com link: 44)
+  ... 75/501 (com link: 47)
+  ... 100/501 (com link: 48)
+  ... 125/501 (com link: 51)
+  ... 150/501 (com link: 53)
+  ... 175/501 (com link: 57)
+  ... 200/501 (com link: 57)
+  ... 225/501 (com link: 58)
+  ... 250/501 (com link: 58)
+  ... 275/501 (com link: 61)
+  ... 300/501 (com link: 61)
+  ... 325/501 (com link: 61)
+  ... 350/501 (com link: 61)
+  ... 375/501 (com link: 62)
+  ... 400/501 (com link: 62)
+  ... 425/501 (com link: 63)
+  ... 450/501 (com link: 63)
+  ... 475/501 (com link: 64)
+  ... 500/501 (com link: 70)
+  ... 501/501 (com link: 71)
+Filmes com link escolhido: 71 / 501  (fontes: {'fenix': 71})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
   [teste falhou] Ray Gunn
-  [teste falhou] Tudo Pode Ser Visto
-  [teste falhou] Eu Sou o Rocky
-  [teste falhou] Vingadores: Ultimato
-  [teste falhou] Esqueceram de Mim
-  [teste falhou] Um Duende em Nova York
-  [teste falhou] O Último Batedor de Carteiras
-Links testados: 33 | ok: 26 | falhas: 7
-  [falhou teste] Ray Gunn - fora da lista nesta rodada (1/3)
-  [falhou teste] Tudo Pode Ser Visto - fora da lista nesta rodada (1/3)
-  [falhou teste] Eu Sou o Rocky - fora da lista nesta rodada (1/3)
-  [falhou teste] Vingadores: Ultimato - fora da lista nesta rodada (1/3)
-  [falhou teste] Esqueceram de Mim - fora da lista nesta rodada (1/3)
-  [falhou teste] Um Duende em Nova York - fora da lista nesta rodada (1/3)
-  [falhou teste] O Último Batedor de Carteiras - fora da lista nesta rodada (1/3)
+  [teste falhou] Dune
+  [teste falhou] Dune: Part Two
+  [teste falhou] You Can See Everything
+  [teste falhou] I Play Rocky
+  [teste falhou] Avengers: Endgame
+  [teste falhou] Home Alone
+  [teste falhou] Elf
+  [teste falhou] The Only Living Pickpocket in New York
+  [teste falhou] Die Hard
+  [teste falhou] The Grinch
+  [teste falhou] The Avengers
+Links testados: 40 | ok: 28 | falhas: 12
+  [falhou teste] Ray Gunn - fora da lista nesta rodada (2/3)
+  [falhou teste] Dune - fora da lista nesta rodada (1/3)
+  [falhou teste] Dune: Part Two - fora da lista nesta rodada (1/3)
+  [falhou teste] You Can See Everything - fora da lista nesta rodada (2/3)
+  [falhou teste] I Play Rocky - fora da lista nesta rodada (2/3)
+  [falhou teste] Avengers: Endgame - fora da lista nesta rodada (2/3)
+  [falhou teste] Home Alone - fora da lista nesta rodada (2/3)
+  [falhou teste] Elf - fora da lista nesta rodada (2/3)
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
+  [falhou teste] Die Hard - fora da lista nesta rodada (1/3)
+  [falhou teste] The Grinch - fora da lista nesta rodada (1/3)
+  [falhou teste] The Avengers - fora da lista nesta rodada (1/3)
 ----------------------------------------------------------------
-Lista: C:\Users\RH\Documents\Arquivo RH\Arquivo Geral\Nova pasta\complementos\3-Grok\brflix_filmes_fixo\brflix\playlists\brflix.m3u
-Filmes: 93  |  Categorias: 15  |  Fontes: {'fenix': 93}
-   - Animação                     6
-   - Aventura                     6
-   - Ação                         24
-   - Comédia                      12
-   - Crime                        7
-   - Drama                        10
-   - Família                      2
-   - Fantasia                     2
-   - Ficção científica            11
-   - Guerra                       1
-   - História                     1
-   - Mistério                     1
-   - Romance                      2
+Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
+Filmes: 159  |  Categorias: 12  |  Fontes: {'fenix': 158, '?': 1}
+   - Animação                     11
+   - Aventura                     13
+   - Ação                         50
+   - Comédia                      27
+   - Crime                        14
+   - Documentário                 1
+   - Drama                        27
+   - Fantasia                     1
+   - Ficção científica            1
+   - História                     6
    - Suspense                     2
    - Terror                       6
 ================================================================

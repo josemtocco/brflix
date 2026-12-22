@@ -1,188 +1,320 @@
 #EXTM3U
 #EXTSIZE:medium
-#EXTINF:5880 tvg-logo="https://image.tmdb.org/t/p/w500/7OTbIk4TwYzpvf1GbOGXAFafxiz.jpg" tvg-name="A Ilha Esquecida" group-title="Animação" content-type="video",A Ilha Esquecida (1h 38m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0059026/img" tvg-name="A Charlie Brown Christmas" group-title="Animação" content-type="video",A Charlie Brown Christmas
+https://stream.fenixhub.online/ff/r/ABm9jspqaKlym-njuewAgFH1tFTgzWqu5riKQVilvJY5w0EbrzIxWtB6K-ROOQbKkqAlMdaY6E_Hxwxpyuiem1ZESa89D3rh9i8ht8DTSlii5kpAD8e5oaudW9ijRuQ?vid=tt0059026
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1756855/img" tvg-name="Coyote vs. Acme" group-title="Animação" content-type="video",Coyote vs. Acme
+https://stream.fenixhub.online/ff/r/hf_MhyKmh2cebztL1DF_BVDM2zPaGwCrrNJsMHMihCrD9RZrQHdji96CedgG2APtzR3WHFSMQdIaO5pT-2ywRGhiF8Z9q911rY?vid=tt1756855
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt36583977/img" tvg-name="Forgotten Island" group-title="Animação" content-type="video",Forgotten Island
 https://stream.fenixhub.online/ff/r/hf_ezfbp_pMWPqXoJl76dYXvkYUUeUXv0dCxJEYJFxu31NXr7God2cpzsGzq-we3whQMlLREhV6rZcN0g1hPehVSxruz1HF9dU?vid=tt36583977
-#EXTINF:8400 tvg-logo="https://image.tmdb.org/t/p/w500/fBS6y0LYX4kU6pPSBYMdQy6SIHX.jpg" tvg-name="Homem-Aranha: Através do Aranhaverso" group-title="Animação" content-type="video",Homem-Aranha: Através do Aranhaverso (2h 20m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt4729430/img" tvg-name="Klaus" group-title="Animação" content-type="video",Klaus
+https://stream.fenixhub.online/ff/r/hf_ZtpYG0uTXthZEHhntz2S5DL95vm5dXRJl12NAWFZFTcLZEFdR3z8hN_zzazZvINAkw9nAccYi0XguNX-3gP6_o6Ooe6Chunni8E?vid=tt4729430
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9362722/img" tvg-name="Spider-Man: Across the Spider-Verse" group-title="Animação" content-type="video",Spider-Man: Across the Spider-Verse
 https://stream.fenixhub.online/ff/r/hf_eAJexILDv5C2p6gjmdVh_CrqUmc6AUYcz7HkAMYUDGkw3OH5333awbSaPiwW0YTwvTEE8Ts2hoSjuiDhG4EP2qPooFxFY8Q?vid=tt9362722
-#EXTINF:7800 tvg-logo="https://image.tmdb.org/t/p/w500/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg" tvg-name="O Bosque Selvagem" group-title="Animação" content-type="video",O Bosque Selvagem (2h 10m)
-https://stream.fenixhub.online/ff/r/hf_x-WLX6b0a79lIQSKQ8CqVjb41NIfQzQM7WpsMPAIFHlmmkJRvgvKhEfcR52vD_z5l-KVBLSJwWdDxef5yNPligdVvRX0AjM?vid=tt2056785
-#EXTINF:5100 tvg-logo="https://image.tmdb.org/t/p/w500/hGnQmQARgtXtoesIGAsmmTbMKfH.jpg" tvg-name="O Grinch" group-title="Animação" content-type="video",O Grinch (1h 25m)
-https://stream.fenixhub.online/ff/r/hf_mD1EqEO7XDkL5wCodHI5qkeN-D0i9oW5ZkvG_eWq9_AB748DNum6ms1HET8kn5A-mB3af3YV9iEgOYMKhZTJg8f0LQ?vid=tt2709692
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt14413964/img" tvg-name="Steps" group-title="Animação" content-type="video",Steps
+https://stream.fenixhub.online/ff/r/rqmLGg4vkSMlpiiaZf5v86AGznTnHX-8qCXzfXqcRY-77yClaKISQ587EpBLLg0O8Nd6er6OGQpnD-HTDcT-JK7FYRpZf6g4U6ltRl-pr8bIlN2eFlWuwdzeUdzO9Wo?vid=tt14413964
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0110357/img" tvg-name="The Lion King" group-title="Animação" content-type="video",The Lion King
 https://stream.fenixhub.online/ff/r/EseidJ-fIkCPgH9yvqJMDMJ17CwHcoLfwgJ4jw_cjXh8MinnH9Ow0mD4EOnK33X_HM0UVLZd7tO4ci3nYMJoAQGcFyizk-4XORAAyg5AjmB7qexIWJtUnp8clKy3Egs?vid=tt0110357
-#EXTINF:6420 tvg-logo="https://image.tmdb.org/t/p/w500/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg" tvg-name="Tipo Irmãs" group-title="Animação" content-type="video",Tipo Irmãs (1h 47m)
-https://stream.fenixhub.online/ff/r/rqmLGg4vkSMlpiiaZf5v86AGznTnHX-8qCXzfXqcRY-77yClaKISQ587EpBLLg0O8Nd6er6OGQpnD-HTDcT-JK7FYRpZf6g4U6ltRl-pr8bIlN2eFlWuwdzeUdzO9Wo?vid=tt14413964
-#EXTINF:10320 tvg-logo="https://image.tmdb.org/t/p/w500/rKg1iPC0xrmyd9cZYvcil8d9I6W.jpg" tvg-name="A Odisseia" group-title="Aventura" content-type="video",A Odisseia (2h 52m)
-https://stream.fenixhub.online/ff/r/AUNECapvPEcO2hDkQdq4WS_CcoXeGzzreJ0tKQ8U6RQ18EOK8j5LOpGPdpxHrcq8QBshYjHVcNh1xcnndscOIIQRGbZ-4zFoDn8ZOCjubzXph3zOl5H4PV5_LZ_hJDE?vid=tt33764258
-#EXTINF:6900 tvg-logo="https://image.tmdb.org/t/p/w500/i996T0lI1fGtFEowiH3V6eZthL0.jpg" tvg-name="De Volta para o Futuro" group-title="Aventura" content-type="video",De Volta para o Futuro (1h 55m)
-https://stream.fenixhub.online/ff/r/hf_TWqFePPnDd70cnOGVo0_qL5ZOP6ymKsOpyKyJEH9QJK56eTM0HaFQzPRVKuXj36lsHOADZ1Yak7kxLy9I_gqbzzBMA?vid=tt0088763
-#EXTINF:9120 tvg-logo="https://image.tmdb.org/t/p/w500/4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg" tvg-name="Harry Potter e a Pedra Filosofal" group-title="Aventura" content-type="video",Harry Potter e a Pedra Filosofal (2h 32m)
-https://stream.fenixhub.online/ff/r/hf_dXft5UEMZZkZnsVjIrfISoXywJig3e8EoCu4Z8GzWnEa8myFiCZEjxxKZ1ngrorB9c2JJQXcj5RUtgYVDd9j4njeB37rclA?vid=tt0241527
-#EXTINF:6000 tvg-logo="https://image.tmdb.org/t/p/w500/adXE99ie9wBdpdvdrB2HDpl9aoV.jpg" tvg-name="O Expresso Polar" group-title="Aventura" content-type="video",O Expresso Polar (1h 40m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0338348/img" tvg-name="The Polar Express" group-title="Animação" content-type="video",The Polar Express
 https://stream.fenixhub.online/ff/r/slV4wuBG_AJLn8GmmcQn8XA6Us6YasnEfjxG3CN9YjZr9VZRGwbjnkdunWiFLeuQrwhG9O5ojbGOxahJZC8ZTNV8pWcq6y15cox8VyQx8c_p3ZmavQzLS1fKcg-gXNU?vid=tt0338348
-#EXTINF:6900 tvg-logo="https://image.tmdb.org/t/p/w500/aEV9QmgBqjRTdjsvdCgdK89tavQ.jpg" tvg-name="Thor" group-title="Aventura" content-type="video",Thor (1h 55m)
-https://stream.fenixhub.online/ff/r/rA5urE0xFnhFMQKdn-oCfONi8Gw2thu_7CM-SmHBpThjRyCJDG2T1GV8LkAYZEs04dULG2f8GvSG8kuXjyDw2No0VxU3yFjr5psiK6JrvCXiPZ0DsgHqvxxfnlQAoz59oFxgpmUKDv_sd5CGSzlaZg?vid=tt0800369
-#EXTINF:8880 tvg-logo="https://image.tmdb.org/t/p/w500/A4kvp7vY1BDLrrQIagRCffLKj1t.jpg" tvg-name="Vingadores: Guerra Infinita" group-title="Aventura" content-type="video",Vingadores: Guerra Infinita (2h 28m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0114709/img" tvg-name="Toy Story" group-title="Animação" content-type="video",Toy Story
+https://stream.fenixhub.online/ff/r/uTIPK8ibzZTQmEL2xAL-L9KE5Z1RzLiC4nhRW3hwVN5xFJ389Ci_xEY4XjWwDjwgbJ0S9CCKy6MGSAQlznt9QiIKlHKqLATXOAYmIFJgdTPBXO5ptB9Nv4PK64EuISY?vid=tt0114709
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt2056785/img" tvg-name="Wildwood" group-title="Animação" content-type="video",Wildwood
+https://stream.fenixhub.online/ff/r/hf_x-WLX6b0a79lIQSKQ8CqVjb41NIfQzQM7WpsMPAIFHlmmkJRvgvKhEfcR52vD_z5l-KVBLSJwWdDxef5yNPligdVvRX0AjM?vid=tt2056785
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt5311514/img" tvg-name="Your Name." group-title="Animação" content-type="video",Your Name.
+https://stream.fenixhub.online/ff/r/RJ1cH-uJN4zUMd2Nl4KubD5eRYfJrKEDHtz7PAbQ9QoAJ2XwPxv1gEseJhKzusfnoB7jehciGelrAPg_poVWkeNx9hLFdZcOXAFe7yZXNf1cJp5YZq3haAH1UL_JQZGDCe6vDmyTraj1ewdlshPALya-4wvqO-15nMDNmT0lETASeIESqC21iyV4xSB0HFSclILik-JteYSAW07JmQYQnqiqf3p4?vid=tt5311514
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0088763/img" tvg-name="Back to the Future" group-title="Aventura" content-type="video",Back to the Future
+https://stream.fenixhub.online/ff/r/hf_TWqFePPnDd70cnOGVo0_qL5ZOP6ymKsOpyKyJEH9QJK56eTM0HaFQzPRVKuXj36lsHOADZ1Yak7kxLy9I_gqbzzBMA?vid=tt0088763
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0373889/img" tvg-name="Harry Potter and the Order of the Phoenix" group-title="Aventura" content-type="video",Harry Potter and the Order of the Phoenix
+https://stream.fenixhub.online/ff/r/hf_FjHgO2aSZapH3_c9F1EBcUCG9zJAGa_zIhxfHzNGor54DpCMf1czHRXQ09Bx3qcNeMzag6ZIt9sYcKMoHzTfExFWA1Dwt2NVbsg?vid=tt0373889
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0241527/img" tvg-name="Harry Potter and the Sorcerer's Stone" group-title="Aventura" content-type="video",Harry Potter and the Sorcerer's Stone
+https://stream.fenixhub.online/ff/r/hf_dXft5UEMZZkZnsVjIrfISoXywJig3e8EoCu4Z8GzWnEa8myFiCZEjxxKZ1ngrorB9c2JJQXcj5RUtgYVDd9j4njeB37rclA?vid=tt0241527
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0104431/img" tvg-name="Home Alone 2: Lost in New York" group-title="Aventura" content-type="video",Home Alone 2: Lost in New York
+https://stream.fenixhub.online/ff/r/hf_cWeDChoV8FOBvwnedoKYNfKd4QX9JOmZtfz1KJRms9SdQwM7s66XQGYxNUi60JgHz0BT_OOgIdJ6AQZ5vgQ0dn02xT3R7sA?vid=tt0104431
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1375666/img" tvg-name="Inception" group-title="Aventura" content-type="video",Inception
+https://stream.fenixhub.online/ff/r/hf_Z3qyWezW0EtSWOuYbk2Ak2K8RwKLS3HWqWSsb9GKxAElmToPqP1U4nbS6jU5e689B2bkmEV1EzJVrnb2S2rmGAEzYg?vid=tt1375666
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0816692/img" tvg-name="Interstellar" group-title="Aventura" content-type="video",Interstellar
+https://stream.fenixhub.online/ff/r/NtZ3tmMmYsIN83OXX1PY1c8_WVtu4oyo-HsvPQqJ36Py4vFs_cqdEuj0KJ_IlJqnxBTdRDFJ7nY3iHUw9qJ7i-ie078x8aLikp57CcV6eYoGBcpxJPA3jguwtyPGA5M?vid=tt0816692
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt12042730/img" tvg-name="Project Hail Mary" group-title="Aventura" content-type="video",Project Hail Mary
+https://stream.fenixhub.online/ff/r/yO7_AonNubaH19iSbYAlayP5U5DWtNS00SyfK9QZIKxxvwYwGwK53hHTWIJLeX3boSlEXFxgxG-amcyChY2G_9zJ3NZfWcFnBw4zbXABwYwc3pIxcla-35i85bwvwvM?vid=tt12042730
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0092005/img" tvg-name="Stand by Me" group-title="Aventura" content-type="video",Stand by Me
+https://stream.fenixhub.online/ff/r/hf_iBmV6y_FHG8Ym0Snjo38qcPv_uo7mhgZDwpw8FExXI2yzcOFGZWz8claZZ-u7bQK2OqCGzGWc-A847aZbtqFYLe_s5LDGm4?vid=tt0092005
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt6262770/img" tvg-name="Tenzing" group-title="Aventura" content-type="video",Tenzing
+https://stream.fenixhub.online/ff/r/hf_87swljRwIEEQnLLnVc9f5wd0Qw9OPozGb24m74bfR5JVdUvj4u_ZoH_0BwGaaFaN-6VN4t6wyCdpVjS5pXKhczIB_hW5IZol2l4?vid=tt6262770
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0363771/img" tvg-name="The Chronicles of Narnia: The Lion, the Witch and the Wardrobe" group-title="Aventura" content-type="video",The Chronicles of Narnia: The Lion, the Witch and the Wardrobe
+https://stream.fenixhub.online/ff/r/hf_7qAmh0GG8P779HuZ5n41dwjCPQkPlot0HvuA5m_69VtUaerJ57c7dM7MkXORwVYsFuF-KNvnKb9rJi3J0Z7iUWEfeiw02A?vid=tt0363771
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0120737/img" tvg-name="The Lord of the Rings: The Fellowship of the Ring" group-title="Aventura" content-type="video",The Lord of the Rings: The Fellowship of the Ring
+https://stream.fenixhub.online/ff/r/hf_fxkvkUVvxPtDncvxSTp7iHovO6P2b5E02rI9JpsdoOFU54wzyOHL1oGEUa1bv3NRYcbX7odYq51LIxqLcHt3P-ntDZZZ1Ry2HlMg?vid=tt0120737
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt28535715/img" tvg-name="Whalefall" group-title="Aventura" content-type="video",Whalefall
+https://stream.fenixhub.online/ff/r/pbSWA42wFAHiRUciUuCoqpct4MXHfyLQDY7nK-cUM0jP1UbAjM2aGUHPRDqNeszpqwR8CemXECwqBOG83hlenZ5Y104dvI_LPhMD5QfoCuZ0RfEtGEjQUC2U23An7j8?vid=tt28535715
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0067992/img" tvg-name="Willy Wonka & the Chocolate Factory" group-title="Aventura" content-type="video",Willy Wonka & the Chocolate Factory
+https://stream.fenixhub.online/ff/r/hf_fATgiQrUbziMFLh_nRhQos2ytwovCuwgYsrAw0FG50MTxsJjdyqqDynfN2N2aIUW_jqcQ0GWgW-m9TuO-A7UKxZ-j2UrizaLEhd9?vid=tt0067992
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0499549/img" tvg-name="Avatar" group-title="Ação" content-type="video",Avatar
+https://stream.fenixhub.online/ff/r/hf_Saa1zYJAwRWw45qlmA2wzzyn5R5OgT48DGvO5nLiNqDTvNF8nxaENuQI9zkEV8zqcrOsi81pqD9D6Bqg5cnGx9Z4vO6s-83mCtDJ?vid=tt0499549
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt2395427/img" tvg-name="Avengers: Age of Ultron" group-title="Ação" content-type="video",Avengers: Age of Ultron
+https://stream.fenixhub.online/ff/r/hf_mL1yvM-lyY-SyvhkYojXi0RC-8AbfQCZx0cgD6zU-QiI1Nk83RFdZjPAGjaqQy9sSLGDYXsAIvg2OblDr5XrSbplkUdrMJ_UfLkh?vid=tt2395427
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt4154756/img" tvg-name="Avengers: Infinity War" group-title="Ação" content-type="video",Avengers: Infinity War
 https://stream.fenixhub.online/ff/r/hf_0Y1B8kTs_V6K6ZSfuzm3qeAh-_Wpg6Fncd6ZTPSJjMnXgXNfOhnG7wI-hlC-JkkccfoDqS5aqdWr9t93bXLmRrK1Zb5h95AIrEE?vid=tt4154756
-#EXTINF:8880 tvg-logo="https://image.tmdb.org/t/p/w500/7qUy7podv41jcj0tOvJNwh6700A.jpg" tvg-name="007 Contra Spectre" group-title="Ação" content-type="video",007 Contra Spectre (2h 28m)
-https://stream.fenixhub.online/ff/r/hf_8w5U38uKKfhcgmt6--jn5UJtCM-vMUsY8BUOA27pnqVQB4MF1Z60P3lfuxQud004FKJrpz7x9ECsQJ66AaIBxxEtiNMZnPrPn2RwHg?vid=tt2379713
-#EXTINF:8640 tvg-logo="https://image.tmdb.org/t/p/w500/lfOk6E07jTLZsxj0SoSoAmTqhk1.jpg" tvg-name="007: Cassino Royale" group-title="Ação" content-type="video",007: Cassino Royale (2h 24m)
-https://stream.fenixhub.online/ff/r/hf_VUtTD-q3RX7Dm57ZPeKcrCh7cRUltWakqWFRZoaw6bF1OfiiBbW4RI9bxcqxPjgyCYjwpERHwC-UYafRV6GTbdFvhnW6amE1A2iLNMHTcrEPvwfez6Qrj_xF?vid=tt0381061
-#EXTINF:7440 tvg-logo="https://image.tmdb.org/t/p/w500/19wxfSXHhuJBRbbfUweCsfXFhpv.jpg" tvg-name="Capitão América: O Primeiro Vingador" group-title="Ação" content-type="video",Capitão América: O Primeiro Vingador (2h 04m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0083658/img" tvg-name="Blade Runner" group-title="Ação" content-type="video",Blade Runner
+https://stream.fenixhub.online/ff/r/hf_u0gxzTQFaDrI8kRNimzrdzAPoVWrUfoSRK829tydGqdDjfbindcNFEZYxO-rwINN8UBZz69jNdFKciP8mLoe0tu0rmKRUhM?vid=tt0083658
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0458339/img" tvg-name="Captain America: The First Avenger" group-title="Ação" content-type="video",Captain America: The First Avenger
 https://stream.fenixhub.online/ff/r/aoShdL60D-UC1ooG-_oDFHlakhIHFf1aLbq2NHoWiSIsVWebiM-Nef6pZIBGG-AQ-bDRHtXZX0bKibhRlONgPNLoDPgjh-6C4NEQf05f-2K1ZXry9bFqgt00oJZ0PhaZXCHru3j44C-lLnY81nhS9TjauBED6NnF78NGErmZRAQz__Gg6mp_jIUAiUjGiLM92IIeJxSJXbHawLaD_rTiEUuX?vid=tt0458339
-#EXTINF:7680 tvg-logo="https://image.tmdb.org/t/p/w500/cJFqqiDYprqExaXatu4AaoMzDG2.jpg" tvg-name="Deadpool & Wolverine" group-title="Ação" content-type="video",Deadpool & Wolverine (2h 08m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0381061/img" tvg-name="Casino Royale" group-title="Ação" content-type="video",Casino Royale
+https://stream.fenixhub.online/ff/r/hf_VUtTD-q3RX7Dm57ZPeKcrCh7cRUltWakqWFRZoaw6bF1OfiiBbW4RI9bxcqxPjgyCYjwpERHwC-UYafRV6GTbdFvhnW6amE1A2iLNMHTcrEPvwfez6Qrj_xF?vid=tt0381061
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt6263850/img" tvg-name="Deadpool & Wolverine" group-title="Ação" content-type="video",Deadpool & Wolverine
 https://stream.fenixhub.online/ff/r/9CD9HlMMp5ckEM-rUn6Q1ESrPPHw5raxAQWTLJ_auT6xBnpB1GHk1Jt6f7qnmFBKs0hj0vHUV1Fikr3CtERH36gSm1mF6ukrQVC7Weet-mLnbIxrnbOwl8zqcywllYo?vid=tt6263850
-#EXTINF:7920 tvg-logo="https://image.tmdb.org/t/p/w500/2PD0HHoyVVAEUhep9JhlKtgyl8m.jpg" tvg-name="Duro de Matar" group-title="Ação" content-type="video",Duro de Matar (2h 12m)
-https://stream.fenixhub.online/ff/r/9_ldXoDMM2DSibyl4ZRY75f02hqhr1z19_3cQpEYLi2CpJm7p48RYzX1A4u3N_Sr1zzKwrFx3PF2_0dP7xMprp3d4HJOhi8Gv3rIGi-CGoPVsLa8ULiaXkRY5rOnbkA?vid=tt0095016
-#EXTINF:7800 tvg-logo="https://image.tmdb.org/t/p/w500/C7MZwRTjvEy7gkWcLJeBGZFE1w.jpg" tvg-name="Homem de Ferro 3" group-title="Ação" content-type="video",Homem de Ferro 3 (2h 10m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt15047880/img" tvg-name="Disclosure Day" group-title="Ação" content-type="video",Disclosure Day
+https://stream.fenixhub.online/ff/r/hf_FXqr_gSEu8rMMjB_1xIy1llf41QeZQJ1DMuApWi8KSFYeMJandAy3aEFRIMxdT-VPd8SVvs4Lsp0jSIX6sNEw9i0PIlY6_eI3U7t5Q?vid=tt15047880
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9419884/img" tvg-name="Doctor Strange in the Multiverse of Madness" group-title="Ação" content-type="video",Doctor Strange in the Multiverse of Madness
+https://stream.fenixhub.online/ff/r/hf_ykYtCl3vL6gVxoxQVo34Q-FfenjPztZcNahj6pdpzS5AiLuxLAwnUoV4Nd7yGwAIN1RlHd9yWTr0pJrUdZNotD5kfBvNPFkq_hGP?vid=tt9419884
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0087182/img" tvg-name="Dune" group-title="Ação" content-type="video",Dune
+https://stream.fenixhub.online/ff/r/hf_IRTuF77THZj6brJJaz1r5gEX0iG-RBQ4RCWYhcIVrqKLhmw6OF47az_dF1iXs_UaH3O6xCw4i11ZAypXfxLYRany0Q?vid=tt0087182
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1631867/img" tvg-name="Edge of Tomorrow" group-title="Ação" content-type="video",Edge of Tomorrow
+https://stream.fenixhub.online/ff/r/hf_H8jrE-qEpS0kChPhp7C_Mp9pUNvETlGDLp1LUuvoNa-6XtxP-SGM_H7LOkYcD5Zrsd6OCdhMtbnqPlVMvFnbWyEXInZXt8vIj7k?vid=tt1631867
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt2015381/img" tvg-name="Guardians of the Galaxy" group-title="Ação" content-type="video",Guardians of the Galaxy
+https://stream.fenixhub.online/ff/r/Pvthiu9rL_jVx46te9z7Fpr7WAL9AtLQQ8kYvTsX7ABRsuYzcZwf-vxy3b-ARussKM0wEfZpycuJJcGIH7WvIXN5hYsSFIv5z6jB2DyNyX5BJmwbXBbAEnm-8LKb0kY?vid=tt2015381
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt7526136/img" tvg-name="Heart of the Beast" group-title="Ação" content-type="video",Heart of the Beast
+https://stream.fenixhub.online/ff/r/hf_ThmLldkFIEfBGRDhappepjWoj_FsT7t72TdJcnRT96wBZI0N0drL-szJ95C52_iY6qVHyH_FY57tnpMWIvpyB7S4FzX0gIwS6I5Y?vid=tt7526136
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt27369017/img" tvg-name="Hope" group-title="Ação" content-type="video",Hope
+https://stream.fenixhub.online/ff/r/hf_ArU1L7xxINAHMbYRitNE6YjDx9gw_2osgbwxjc_oP9NT86gOocduemH3vsI1yQlhk572VpdTgDQo1Uq2ny25hE_I2w?vid=tt27369017
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt35866986/img" tvg-name="How to Rob a Bank" group-title="Ação" content-type="video",How to Rob a Bank
+https://stream.fenixhub.online/ff/r/hf_6tmb80qrXmt2WEyzNXGO8u7BOGNoBwz9Ybr4HYtAokv-J4wkdB2jnpZzwj_vIhKRHYDIcKIVU0u-A-INwP_RB5H8q3kMYKg?vid=tt35866986
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0371746/img" tvg-name="Iron Man" group-title="Ação" content-type="video",Iron Man
+https://stream.fenixhub.online/ff/r/SK4lHMHX5b-ehvwOdUEEUAQPhouuXqbBd5D3rtWQeyHkkhEZkOBVDPWqzZqnjUpNqJklik1JXRiGAO9ZTATM0b_daMgeZBKrzjbxTyZahu9bMTWESdFQ2qjsz5c3GTzz97xTO-iXtrjPsB2KrNQye7jxFDovxBk498UT9b9HP-ib1qQ4XuI6Hqw?vid=tt0371746
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1300854/img" tvg-name="Iron Man 3" group-title="Ação" content-type="video",Iron Man 3
 https://stream.fenixhub.online/ff/r/hf_Qdssgak_FMxQh0X2cpV8VsQ94p6hUVoRGK4KIjFRpNRLw49WjJ4mOHQXccy9AjDq8S42UyZBbveLd6E4TI2EYgf1IDfUdg?vid=tt1300854
-#EXTINF:7980 tvg-logo="https://image.tmdb.org/t/p/w500/1nkwRL17cAGO8A1yu3miRBdvOsl.jpg" tvg-name="Homem-Aranha: De Volta ao Lar" group-title="Ação" content-type="video",Homem-Aranha: De Volta ao Lar (2h 13m)
-https://stream.fenixhub.online/ff/r/zuw-MSaRTJGdZ8ViogcW31HZbx4bs8-tymQ3dB4958nDNovbfpOOhv9eX2ka1pjFVUVuCnOEpi0KS211bhqb4Dzo1Wl1w3k8-8okUUm9uK0cxDSJaROjuhjb0pJkVrBcmUhwTcWoFMBwhOgX-D3Sg7OOnRueRkM6ijk27v9cMZorRME?vid=tt2250912
-#EXTINF:8160 tvg-logo="https://image.tmdb.org/t/p/w500/5KSQkozSelQj6bq8NCKtINvsSSj.jpg" tvg-name="Jogos Vorazes: A Esperança - O Final" group-title="Ação" content-type="video",Jogos Vorazes: A Esperança - O Final (2h 16m)
-https://stream.fenixhub.online/ff/r/hf_uyLberSdCTffC4N96lL4va6bGK8Bn3ewko8h3qvUP3vN8qTxkr7v7TjW9tPR8DzrnS9FgGAaSKeF8kEGHqEKc5cgkA93cfg?vid=tt1951266
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt7975244/img" tvg-name="Jumanji: The Next Level" group-title="Ação" content-type="video",Jumanji: The Next Level
+https://stream.fenixhub.online/ff/r/hf_0Umc35q_mXUFdo6JGFSjOvqv9HO8Yt3MFMLmCksmVC2t02R1DWVEG_wwVMuqC_wgmQTfmfVR6wV4hmvxJFCSmyqaAw8YzA?vid=tt7975244
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0110413/img" tvg-name="Léon: The Professional" group-title="Ação" content-type="video",Léon: The Professional
+https://stream.fenixhub.online/ff/r/hf_pRhbjR26Sia1AOdK2GMGHnBuiFwMhkQFAb0oOREEWOxKtiJp2Yg4PQ9xqW1W1a3onwyD8aD3wfofSonwKPqCXyWomgWeo54g2xyB?vid=tt0110413
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9603208/img" tvg-name="Mission: Impossible - The Final Reckoning" group-title="Ação" content-type="video",Mission: Impossible - The Final Reckoning
 https://stream.fenixhub.online/ff/r/hf_o8AHuv4XIBRlNJFjlshBkRdV7h9jLHccRn4-fhgD_pV8PuOrpKLL4uoOOcXiLdt3UEniRXa4VFkyE3LxYflq9DJNIrjM-l_JLe8pMQ?vid=tt9603208
-#EXTINF:6960 tvg-logo="https://image.tmdb.org/t/p/w500/iILiJSRViTEcF23MHhGCbVm3mfW.jpg" tvg-name="Mortal Kombat 2" group-title="Ação" content-type="video",Mortal Kombat 2 (1h 56m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt17490712/img" tvg-name="Mortal Kombat II" group-title="Ação" content-type="video",Mortal Kombat II
 https://stream.fenixhub.online/ff/r/hf_Xk0XeI05Dml35CgEJh_62OLdAboHIWrgV4yOYuBYzFOB0dmEEniSkQn0lqHtVirClTC62lyQ-pxl4EdCpXRZqgxfH9YbyZHAcsRsIg?vid=tt17490712
-#EXTINF:6780 tvg-logo="https://image.tmdb.org/t/p/w500/ibubeKZuo4ZI2Zu2Dm2s0gmMvuk.jpg" tvg-name="No Limite do Amanhã" group-title="Ação" content-type="video",No Limite do Amanhã (1h 53m)
-https://stream.fenixhub.online/ff/r/hf_H8jrE-qEpS0kChPhp7C_Mp9pUNvETlGDLp1LUuvoNa-6XtxP-SGM_H7LOkYcD5Zrsd6OCdhMtbnqPlVMvFnbWyEXInZXt8vIj7k?vid=tt1631867
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt29603959/img" tvg-name="Novocaine" group-title="Ação" content-type="video",Novocaine
 https://stream.fenixhub.online/ff/r/hf_l8Uedq8BU-IPeOVolrGwW6oSfvRgvQ7wRGciItWgWpbV8y6JOS1P2D2H9XTDg1ftZonoWifklbt1WWWUuEDvGnk-by-UALs?vid=tt29603959
-#EXTINF:7080 tvg-logo="https://image.tmdb.org/t/p/w500/1C2qbfUW3lTzb8vpZeG8pjYzW3Q.jpg" tvg-name="Ponto Sem Retorno" group-title="Ação" content-type="video",Ponto Sem Retorno (1h 58m)
-https://stream.fenixhub.online/ff/r/hf_Pt9BhH_eD7O2RL9clsnFNInJ7QkJ_Fitwhdu8Mtje0gw0bzEQbddUChD6TKB0_iUvi7cAzDS9JEXvRQULizmRwPp3YxcWfM?vid=tt21285562
-#EXTINF:9960 tvg-logo="https://image.tmdb.org/t/p/w500/b089YkBDJjOGDQxXkOXBR06Lz2Y.jpg" tvg-name="Scarface" group-title="Ação" content-type="video",Scarface (2h 46m)
-https://stream.fenixhub.online/ff/r/hf_qPtbRlBNYj1-hHlPBW4bWVMjDXnSqjZenGQE5OjUYljjm6AilNfJCaGaIHevYUb9Y66_bk5VK99RZmc2A03bojdYOw?vid=tt0086250
-#EXTINF:6600 tvg-logo="https://image.tmdb.org/t/p/w500/tfM1T6tAivjvy0sLwt6Y9WvlmzB.jpg" tvg-name="Sonic 3: O Filme" group-title="Ação" content-type="video",Sonic 3: O Filme (1h 50m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt14948432/img" tvg-name="Red One" group-title="Ação" content-type="video",Red One
+https://stream.fenixhub.online/ff/r/hf_vOIWIXSSafQQYpQHXl3ihjB4rUJ5JPGiE15FWtDysBoeoK2hqPGH7BSQhVFDSRbmfdAknT3QN_4vzrn7Ud_6qDOYfgG9eECD3br6yg?vid=tt14948432
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt35538033/img" tvg-name="Resident Evil" group-title="Ação" content-type="video",Resident Evil
+https://stream.fenixhub.online/ff/r/hf_4VAVuSeQVuoK3OWmnaPOudMnNYUb_lat8aq9070S_wUNBhJIchjfJ8LKoPCgy_Zfy6lIk_daLTaVIPSdVDpknFeyfUFW3HU?vid=tt35538033
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9376612/img" tvg-name="Shang-Chi and the Legend of the Ten Rings" group-title="Ação" content-type="video",Shang-Chi and the Legend of the Ten Rings
+https://stream.fenixhub.online/ff/r/hf_aLZUGZW7nzcc_HmRDHNgobycfK4nmEQYBHgXMiDnNwC91_TI-MTIXH9F8SAm8x9Y6OfY5kAndx7rnuKxChJbHxa2XA?vid=tt9376612
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt18259086/img" tvg-name="Sonic the Hedgehog 3" group-title="Ação" content-type="video",Sonic the Hedgehog 3
 https://stream.fenixhub.online/ff/r/hf_RgUbifh7XVMPRomeFgDwwRrBczyFx24P1ozGWL2FDd2sFtrdBHj5z9IZdtiWpbiiqBWCOlh1PN6M_CGxNT3wilTw1cVS0r71Ihw?vid=tt18259086
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt2379713/img" tvg-name="Spectre" group-title="Ação" content-type="video",Spectre
+https://stream.fenixhub.online/ff/r/hf_8w5U38uKKfhcgmt6--jn5UJtCM-vMUsY8BUOA27pnqVQB4MF1Z60P3lfuxQud004FKJrpz7x9ECsQJ66AaIBxxEtiNMZnPrPn2RwHg?vid=tt2379713
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt22084616/img" tvg-name="Spider-Man: Brand New Day" group-title="Ação" content-type="video",Spider-Man: Brand New Day
 https://stream.fenixhub.online/ff/r/hf_P5-fa8Ixb_WGaJmTEy61UE6XJHkEQ8rZIlIk0XxbaDH5pvELBNUZJIxpq75bfbtGi0DyzsHhdW1Xg1K7iqJV0CQjnUu2tXs?vid=tt22084616
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt2250912/img" tvg-name="Spider-Man: Homecoming" group-title="Ação" content-type="video",Spider-Man: Homecoming
+https://stream.fenixhub.online/ff/r/zuw-MSaRTJGdZ8ViogcW31HZbx4bs8-tymQ3dB4958nDNovbfpOOhv9eX2ka1pjFVUVuCnOEpi0KS211bhqb4Dzo1Wl1w3k8-8okUUm9uK0cxDSJaROjuhjb0pJkVrBcmUhwTcWoFMBwhOgX-D3Sg7OOnRueRkM6ijk27v9cMZorRME?vid=tt2250912
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt10872600/img" tvg-name="Spider-Man: No Way Home" group-title="Ação" content-type="video",Spider-Man: No Way Home
+https://stream.fenixhub.online/ff/r/xPxl6MdE20OBu6toqOiGr-TvNIvPtigAf8WdMskOYrAWuKRWtZ_PMXDh_8TFftKq7t7kYIisdO3NbKDInlCTNkX2NY42iEpj0qFbVgFtrJ5EC5KdwyCREtUxIhB0YaE?vid=tt10872600
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt21285562/img" tvg-name="The Dog Stars" group-title="Ação" content-type="video",The Dog Stars
+https://stream.fenixhub.online/ff/r/hf_Pt9BhH_eD7O2RL9clsnFNInJ7QkJ_Fitwhdu8Mtje0gw0bzEQbddUChD6TKB0_iUvi7cAzDS9JEXvRQULizmRwPp3YxcWfM?vid=tt21285562
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt27165187/img" tvg-name="The End of Oak Street" group-title="Ação" content-type="video",The End of Oak Street
+https://stream.fenixhub.online/ff/r/hf_qOEryNM4TBpdP45KZabc1co97-QJv3kgydzflDSE0CPkJ6lhC1EJC0yg89Ddvg1aFbvqA4U1FCzsgyyF9tj8tsremw?vid=tt27165187
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt10676052/img" tvg-name="The Fantastic Four: First Steps" group-title="Ação" content-type="video",The Fantastic Four: First Steps
+https://stream.fenixhub.online/ff/r/hf_JIk11DTdSK1uX6bsVlmpVwbjYXs3YKbnam6K_aj9hJktd43dsU3RcV7-6TZLCXWvcWpSwwULd0l-TVh8_xYX7qqzJ9YGWQx_AKDg?vid=tt10676052
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0232500/img" tvg-name="The Fast and the Furious" group-title="Ação" content-type="video",The Fast and the Furious
 https://stream.fenixhub.online/ff/r/hf_FoRJ6QJfs2KChSctaRery0eYLCn_dETcGNpHizYg51V3bW-FfcTuOLpykTLP4fz1-FXvWBzjvTasLFDRFOc7c_7LjO5L7aw?vid=tt0232500
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0119116/img" tvg-name="The Fifth Element" group-title="Ação" content-type="video",The Fifth Element
+https://stream.fenixhub.online/ff/r/hf_3jU1WM1LM5ADt7o5-sEXPCuzDANqB_rcDWCtDl__2lUHFCZQy1w1XYzTkBcYbW7sekVRhHl359fcvby6-cBme3ZMtGr4c0iJ1BQ?vid=tt0119116
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt13654226/img" tvg-name="The Gorge" group-title="Ação" content-type="video",The Gorge
+https://stream.fenixhub.online/ff/r/hf_yhVUaqv_r9dtP3mnVR_VUF4MZqA6VrjB2aJQwmE57ChubjH-0MCTPYwlju8hgTM0t-LLVtro8EvXLO79MDcEMlMvW0P7UMRo0WD8Fw?vid=tt13654226
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1649418/img" tvg-name="The Gray Man" group-title="Ação" content-type="video",The Gray Man
 https://stream.fenixhub.online/ff/r/hf_gfBfKUulZceJKQbXFZp_8kAToYmYA4U7R_8kGA57pcLqKv-Ezzin4D5RrJJQGLrvZHWu3FKVtIZUISCiQC7sbWhwxg?vid=tt1649418
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1392170/img" tvg-name="The Hunger Games" group-title="Ação" content-type="video",The Hunger Games
+https://stream.fenixhub.online/ff/r/NLpCHoPpj6L74HDc6w4mFMTS-SFs7SXg89fqKBhqTD9O7Wr1dZ9khDZCWQa1azXnrqC8wls_PzufKCa3vteIAnsOqQPe2Q6mD22Ezos7AvslNqsQXktczyTP4blco_c?vid=tt1392170
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1951266/img" tvg-name="The Hunger Games: Mockingjay - Part 2" group-title="Ação" content-type="video",The Hunger Games: Mockingjay - Part 2
+https://stream.fenixhub.online/ff/r/hf_uyLberSdCTffC4N96lL4va6bGK8Bn3ewko8h3qvUP3vN8qTxkr7v7TjW9tPR8DzrnS9FgGAaSKeF8kEGHqEKc5cgkA93cfg?vid=tt1951266
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt10545296/img" tvg-name="The Hunger Games: The Ballad of Songbirds & Snakes" group-title="Ação" content-type="video",The Hunger Games: The Ballad of Songbirds & Snakes
+https://stream.fenixhub.online/ff/r/hf_mCqVdM_oHbrhVoZl_EJ6E43fcxBMpL7Or0roVhXOkCHEkRLkwHqCnC3xs2ZD-0ASxJ4GhpUM1RQxtSCp98yUVxdO7g?vid=tt10545296
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt33764258/img" tvg-name="The Odyssey" group-title="Ação" content-type="video",The Odyssey
+https://stream.fenixhub.online/ff/r/AUNECapvPEcO2hDkQdq4WS_CcoXeGzzreJ0tKQ8U6RQ18EOK8j5LOpGPdpxHrcq8QBshYjHVcNh1xcnndscOIIQRGbZ-4zFoDn8ZOCjubzXph3zOl5H4PV5_LZ_hJDE?vid=tt33764258
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt31728330/img" tvg-name="They Will Kill You" group-title="Ação" content-type="video",They Will Kill You
 https://stream.fenixhub.online/ff/r/hf_CGKAeA9z2FKsC3ywaldh7DASLJsVh8uDGwl_V3kYq2aE74-2p1JzkYDk_M0nH99-WnsHbcYB6VreV2M_MndoABQPml7fbbdh2VF6mg?vid=tt31728330
-#EXTINF:7560 tvg-logo="https://image.tmdb.org/t/p/w500/zkysYSX51ddSPQuiDTjkGCS6vyh.jpg" tvg-name="Thunderbolts*" group-title="Ação" content-type="video",Thunderbolts* (2h 06m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0800369/img" tvg-name="Thor" group-title="Ação" content-type="video",Thor
+https://stream.fenixhub.online/ff/r/rA5urE0xFnhFMQKdn-oCfONi8Gw2thu_7CM-SmHBpThjRyCJDG2T1GV8LkAYZEs04dULG2f8GvSG8kuXjyDw2No0VxU3yFjr5psiK6JrvCXiPZ0DsgHqvxxfnlQAoz59oFxgpmUKDv_sd5CGSzlaZg?vid=tt0800369
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt20969586/img" tvg-name="Thunderbolts*" group-title="Ação" content-type="video",Thunderbolts*
 https://stream.fenixhub.online/ff/r/hf_F5xGGqR_SuiVOOsLED9B4l4ieho-98K6BzS64SrL22P3vMXAjzFSVQ7CfYti1iZJUjwc52jruD-vgPbFy84R2Iih9tZSQdoIknA?vid=tt20969586
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0942385/img" tvg-name="Tropic Thunder" group-title="Ação" content-type="video",Tropic Thunder
 https://stream.fenixhub.online/ff/r/hf_-0bgh9bHCLGhZS1jed1vDQpbPK5dzfXV_3tdtkHHOsCg2Fesbne73seOsvQBVOkvAPPNdq8onkGXwiAmrKVBKviKdw?vid=tt0942385
-#EXTINF:8460 tvg-logo="https://image.tmdb.org/t/p/w500/uvzqTsRmUzk9mJVzX8cMSWMyM5l.jpg" tvg-name="Vingadores: Era de Ultron" group-title="Ação" content-type="video",Vingadores: Era de Ultron (2h 21m)
-https://stream.fenixhub.online/ff/r/hf_mL1yvM-lyY-SyvhkYojXi0RC-8AbfQCZx0cgD6zU-QiI1Nk83RFdZjPAGjaqQy9sSLGDYXsAIvg2OblDr5XrSbplkUdrMJ_UfLkh?vid=tt2395427
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt12003946/img" tvg-name="Violent Night" group-title="Ação" content-type="video",Violent Night
+https://stream.fenixhub.online/ff/r/hf_IEpNIJA1HE61WE9qKDVoZaUv4lVYra1iO6UOAQfCpcKP2ikkHaktSydky-VB9954NVLhXwB3q0AHUNN6InD77a7ydLfGjpGQDtc?vid=tt12003946
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt31434639/img" tvg-name="Warfare" group-title="Ação" content-type="video",Warfare
 https://stream.fenixhub.online/ff/r/hf_u2Y6y_B4ydg8NeSqpLGY6JtGxMo3ITF3OJNixgx0AXTjgk63O2CkoGyJVVix6bwBj2j9AomJc2_Rpc133W5hKyrb6I7oVW9d2jgHIw?vid=tt31434639
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0120903/img" tvg-name="X-Men" group-title="Ação" content-type="video",X-Men
+https://stream.fenixhub.online/ff/r/hf_Sp5Ds9yqi4Mlhe6RJWBDXk5OAeCngocvHmfariOEXGqk5HzYejA9y4WFlIY6-Y_5QDkkJMlL-1F3_YUp2uk-0gOZRkqJKcU?vid=tt0120903
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt3385516/img" tvg-name="X-Men: Apocalypse" group-title="Ação" content-type="video",X-Men: Apocalypse
+https://stream.fenixhub.online/ff/r/hf_i3Wd2dQD4iltjtsml0R_lClaCuTh5BqWDoZpMplyD6NfzP_G3F9jN01YblrDvO99HIwqbXeqzc-JrRiHxacgJ1l7ct7MSGA?vid=tt3385516
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0290334/img" tvg-name="X2: X-Men United" group-title="Ação" content-type="video",X2: X-Men United
 https://stream.fenixhub.online/ff/r/hf_EO9M8tk_SRKB16T4FxflrSV4snypgwaJEQEM1iFE5LAjCEmuZHLvBi3uo4WWIsIZEhfwRmhZu3KotlRdS4eCt3QNXTJp11c24cA?vid=tt0290334
-#EXTINF:5700 tvg-logo="https://image.tmdb.org/t/p/w500/4GxuPJxUcArRpfBGJL6BG3B4Cb9.jpg" tvg-name="American Pie: A Primeira Vez é Inesquecível" group-title="Comédia" content-type="video",American Pie: A Primeira Vez é Inesquecível (1h 35m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0085334/img" tvg-name="A Christmas Story" group-title="Comédia" content-type="video",A Christmas Story
+https://stream.fenixhub.online/ff/r/hf_u-O3ydmIdIY_gx7qtqY0Y_PU5rq1QSE7vm2hfMa_SkDtlZ1d7Q0iCsOcn3xfEMv98tdFkF91hJl9HR-yA02Vnyt4xiEDJI-ojO8j?vid=tt0085334
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0163651/img" tvg-name="American Pie" group-title="Comédia" content-type="video",American Pie
 https://stream.fenixhub.online/ff/r/hf_8szOMx_KL-TG_YL1Q5rgAxyU945aFcYL7Mi4ohnP38IO1r7FdcsCMfkcO0AJiXg2pWaweJ65B4Fo3OjP73hhv9RNbWqHkqNRvCI?vid=tt0163651
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0211915/img" tvg-name="Amélie" group-title="Comédia" content-type="video",Amélie
+https://stream.fenixhub.online/ff/r/hf_ajUcJB9qkHOnLxrzS7N6Ea6hCMWpGNye8akSrNaSXsSVFVWhf7e5q9OPfcxRoP_uBhPPKiMSlErDc_eTuy-D8FmcU6ieMJg?vid=tt0211915
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0097165/img" tvg-name="Dead Poets Society" group-title="Comédia" content-type="video",Dead Poets Society
+https://stream.fenixhub.online/ff/r/hf_MW-4aW9XqovYhpQVlmb3trtLkKwBJdF2ClCavfvzsRLjBBPe6zHUJzlBu-Qrpsp2T5rOUzQE3UmIm8cJoNI1xBtssGY9R0pBXTY?vid=tt0097165
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt31176520/img" tvg-name="Eddington" group-title="Comédia" content-type="video",Eddington
 https://stream.fenixhub.online/ff/r/hf_Sql3sBcNCyRq0oF7Y1fe8hgD2YHcK8QmfFOk24kphNY1MXfmOsJUhbmPWrRqqXf9Di9bs7L8DRCK7W3QE_IEfuqcnw?vid=tt31176520
-#EXTINF:7860 tvg-logo="https://image.tmdb.org/t/p/w500/9H8PNc4JJRjPnfSh8gGukD0CbqQ.jpg" tvg-name="Entre Facas e Segredos" group-title="Comédia" content-type="video",Entre Facas e Segredos (2h 11m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt39126701/img" tvg-name="Holiday Ever After: A Disney World Wish Come True" group-title="Comédia" content-type="video",Holiday Ever After: A Disney World Wish Come True
+https://stream.fenixhub.online/ff/r/hf_mzW1DYZHnX7C3AcR5tc5jXEVIvZoOCJBeBgv9nXedH2-11Ni_alQvec7MaD_4kahdHNKzEujzYVOV7UJ6sWzQJGpbkWUF8KGc9JH?vid=tt39126701
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0170016/img" tvg-name="How the Grinch Stole Christmas" group-title="Comédia" content-type="video",How the Grinch Stole Christmas
+https://stream.fenixhub.online/ff/r/hf_anTOpToLunDFZpjOjoc4JwUb7yjo5RyU0J-uyPzX3b-tbbD4vIq66VxF_axw0uen5wLMJZNUXooCkwkDNZaJsPKTwIrmaL0?vid=tt0170016
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt8946378/img" tvg-name="Knives Out" group-title="Comédia" content-type="video",Knives Out
 https://stream.fenixhub.online/ff/r/hf_0ZXke9Z1fZ7ePNk2wKWrYU8Yd1BMpMGtvEr-c0BOnEpLLaGvVNdAIkCWW4A0ZIj8G1WYE-ftVNXvQWInLqRGQPpFsw?vid=tt8946378
-#EXTINF:7200 tvg-logo="https://image.tmdb.org/t/p/w500/qffLHZU9mU0zqmOISnjir2oDEsR.jpg" tvg-name="Esqueceram de Mim 2: Perdido em Nova York" group-title="Comédia" content-type="video",Esqueceram de Mim 2: Perdido em Nova York (2h)
-https://stream.fenixhub.online/ff/r/hf_cWeDChoV8FOBvwnedoKYNfKd4QX9JOmZtfz1KJRms9SdQwM7s66XQGYxNUi60JgHz0BT_OOgIdJ6AQZ5vgQ0dn02xT3R7sA?vid=tt0104431
-#EXTINF:5820 tvg-logo="https://image.tmdb.org/t/p/w500/cSkGfMmrtNqd3MmFtBFoq1Ruc8p.jpg" tvg-name="Férias Frustradas de Natal" group-title="Comédia" content-type="video",Férias Frustradas de Natal (1h 37m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt3850590/img" tvg-name="Krampus" group-title="Comédia" content-type="video",Krampus
+https://stream.fenixhub.online/ff/r/hf_Fr7M-wnNC7xW0EWEM5ecvfIm2JKF1b8w99FB66SdVn6QmDJccO0Rzuymd_ZHM18dM0sCCULvE7DvEGuKSwjex2U5qQ?vid=tt3850590
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0314331/img" tvg-name="Love Actually" group-title="Comédia" content-type="video",Love Actually
+https://stream.fenixhub.online/ff/r/hf_n0GW3MNLyDji-6qsT-XfylvGeFJpHHO6bP4FKpQSYs1kAq98D_SigF27QM4ZzY3FjD_0zk6W56JRjo6Zfj7zBXIJpSR6FLY?vid=tt0314331
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0097958/img" tvg-name="National Lampoon's Christmas Vacation" group-title="Comédia" content-type="video",National Lampoon's Christmas Vacation
 https://stream.fenixhub.online/ff/r/hf_W60VQXJoZP1qIexLJq28ues3rddnIlKgmsDO-c38i_I_HEEoC0BnPC7R206SsHNd4wlM-reMXji9NAM2sV330AnQPb9P8QTXbSYE?vid=tt0097958
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt1527793/img" tvg-name="No Other Choice" group-title="Comédia" content-type="video",No Other Choice
 https://stream.fenixhub.online/ff/r/hf_ypcVuvR7y7V_hxUnhJe6sloO6OFDmODfVD-9UFlJyr7nGRcaHC_X6LPnXsp5RvNfz9neKhApcVY5wQMdOKuRgjNpFQ?vid=tt1527793
-#EXTINF:8160 tvg-logo="https://image.tmdb.org/t/p/w500/4TvrnjDdIACRp9Jy4KWO3VxrUrg.jpg" tvg-name="O Amor Não Tira Férias" group-title="Comédia" content-type="video",O Amor Não Tira Férias (2h 16m)
-https://stream.fenixhub.online/ff/r/hf_MkSour4GgSeWy9jxAwfpJNDvvhgy7Nfdbvb0wfd3hhpICYznDnatdozAWqjMn9xis9Na1CpxZuhbDSvY-vTHcZ__ayzoVAwHxUQHYbHNhOi26uxfK_iGQ7A?vid=tt0457939
-#EXTINF:6420 tvg-logo="https://image.tmdb.org/t/p/w500/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg" tvg-name="O Convite" group-title="Comédia" content-type="video",O Convite (1h 47m)
-https://stream.fenixhub.online/ff/r/hf_yvCwLL8AdfkUeoLjU9NKLjn-ZUBFBn0UriEmNoNEKpF3kFTZ_xMqu4IUHzWOfjL4W1ns-0TXiQSl50P1zKiSr6KoDEZkWm8?vid=tt14173636
-#EXTINF:8100 tvg-logo="https://image.tmdb.org/t/p/w500/zoZvqAlIt6U8XWyo2ROU2SpTVAc.jpg" tvg-name="Simplesmente Amor" group-title="Comédia" content-type="video",Simplesmente Amor (2h 15m)
-https://stream.fenixhub.online/ff/r/hf_n0GW3MNLyDji-6qsT-XfylvGeFJpHHO6bP4FKpQSYs1kAq98D_SigF27QM4ZzY3FjD_0zk6W56JRjo6Zfj7zBXIJpSR6FLY?vid=tt0314331
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt7131622/img" tvg-name="Once Upon a Time in... Hollywood" group-title="Comédia" content-type="video",Once Upon a Time in... Hollywood
+https://stream.fenixhub.online/ff/r/nvvy-ryrfUij9_6_sUBY4fy5PvMzEzPnNXKEngUgLCwFs45R4jpOC2_s4jaI0MQrD8-gGjUhS53UuyFBq5n_MYwu0LGeinYKNihFgii4rwZW7TPJzIcHUeqEZH74oKN7DAgQ8_zmakUL4Ao0JA?vid=tt7131622
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0096061/img" tvg-name="Scrooged" group-title="Comédia" content-type="video",Scrooged
+https://stream.fenixhub.online/ff/r/hf__ZYONHj5QGs0O93-YrkcORZVNOHlCm9LB_ot8Ta6sZevyjsIGvtKdCTHryfyzBNw8ypqOq6CrWwBPIQYJkGqSibbieU0wa1OqTw?vid=tt0096061
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt6611324/img" tvg-name="The Bodyguard" group-title="Comédia" content-type="video",The Bodyguard
+https://stream.fenixhub.online/ff/r/hf_P6xWrPhvEv-epXIsb0ZaTwf-1hI9G_XsmuaEpzZSOEeaz0nt7zLoGodjpvf4qYkRE8rBKB4f091YXQxtZKpHU8HnUZIq5ZWVCDo?vid=tt6611324
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt33071426/img" tvg-name="The Drama" group-title="Comédia" content-type="video",The Drama
+https://stream.fenixhub.online/ff/r/hf_Zm6-ejfV9pVnk_WJIUtwvigrzdDLgwx3xGJJ7506cVF55MTAnGiqQSfKaoKaFDeHPrHl7F6bRqAR4sFBkPDuILed3bl-Ykh2iHE7wQ?vid=tt33071426
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0265208/img" tvg-name="The Girl Next Door" group-title="Comédia" content-type="video",The Girl Next Door
 https://stream.fenixhub.online/ff/r/hf_qbzyzJHYxOZa5tx8qdzlEmxz5vONCvKjk9uJLFqfnHpSqZHLrJiStAXOGI3BB8HqELqA5Y6BcUR0YQaN2yR8c-pc4A?vid=tt0265208
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt14849194/img" tvg-name="The Holdovers" group-title="Comédia" content-type="video",The Holdovers
+https://stream.fenixhub.online/ff/r/hf_wShLVRYZPCVwyGelY3iWzVhryp_88BjRfkyWhGupkCqbwR6y2RAHzmJ3NqdkGJOZXgTjjnLW0ogiNhaJzfQzh6fXXpAnInQ?vid=tt14849194
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0457939/img" tvg-name="The Holiday" group-title="Comédia" content-type="video",The Holiday
+https://stream.fenixhub.online/ff/r/hf_MkSour4GgSeWy9jxAwfpJNDvvhgy7Nfdbvb0wfd3hhpICYznDnatdozAWqjMn9xis9Na1CpxZuhbDSvY-vTHcZ__ayzoVAwHxUQHYbHNhOi26uxfK_iGQ7A?vid=tt0457939
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt14173636/img" tvg-name="The Invite" group-title="Comédia" content-type="video",The Invite
+https://stream.fenixhub.online/ff/r/hf_yvCwLL8AdfkUeoLjU9NKLjn-ZUBFBn0UriEmNoNEKpF3kFTZ_xMqu4IUHzWOfjL4W1ns-0TXiQSl50P1zKiSr6KoDEZkWm8?vid=tt14173636
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9764362/img" tvg-name="The Menu" group-title="Comédia" content-type="video",The Menu
 https://stream.fenixhub.online/ff/r/hf_vqhl4eHDFHT8sTiTZ6nOZfuX6gW_p1ehfZFVmhOcTj5Hv9PAhgEWeGCXg2HJG3XEqwcVdliwOSHr6tksjT2UJbcwA19TA1dDjoRy?vid=tt9764362
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0104940/img" tvg-name="The Muppet Christmas Carol" group-title="Comédia" content-type="video",The Muppet Christmas Carol
+https://stream.fenixhub.online/ff/r/hf_jsNJIW1f-l706IRAy7z9iBruI55PyunPBvA18UXqcISvQHkrx56ugVdn5BpImTvlCaphM7wIRqXQtaEvwI1oZf4QwQ?vid=tt0104940
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt37969426/img" tvg-name="The Muppet Show" group-title="Comédia" content-type="video",The Muppet Show
 https://stream.fenixhub.online/ff/r/hf_LigEpGwiy-dqAbPgs5UjE5pRr9cV_RoYc898DjLMZ-2AvAnQElU0lQqhlsd5hxw6NRK2XrF9ykWG8JZDxEZDeCfMS2D6kiCZ-To?vid=tt37969426
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt13007592/img" tvg-name="The Noel Diary" group-title="Comédia" content-type="video",The Noel Diary
+https://stream.fenixhub.online/ff/r/hf_RGeUeuE7xdBAM7zgYz8HzUb-QoxJ_NWxXJvANFNgVmmidmQ-_Y4wYTK8fLm6ld2G5Zz-vVkzoJPj_Bhjo4eLHHcNwQ?vid=tt13007592
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0111070/img" tvg-name="The Santa Clause" group-title="Comédia" content-type="video",The Santa Clause
+https://stream.fenixhub.online/ff/r/odiT8NjsTwN06UavStOiHSmAk5izrwH1v6Ze8EP9cDK9tbkx8qQSiDFuWHL2f3tM-Qd0YD-Yy7vDtqnCPYf5HoyV4VzTjcuRe1bRj0HpFFiVZ9ZKP2aTjraSxW3eEN0wIGKYtbp59c4X79EzkQ?vid=tt0111070
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0047673/img" tvg-name="White Christmas" group-title="Comédia" content-type="video",White Christmas
+https://stream.fenixhub.online/ff/r/hf_4IcKliBcl0SQ2xMH-VpnnRFMQwAowgu3zQjU8QBQuJqpYSEzsRgFifFqTjWHW3eq5WqF7SIbVGM-OAHPCUEEjvzrV9Dt-C4EDd2X?vid=tt0047673
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt29611136/img" tvg-name="Wicker" group-title="Comédia" content-type="video",Wicker
+https://stream.fenixhub.online/ff/r/hf_sN8LfogP8S_ZiGVUQoYxQR9DJTAaXDfIIelWo7s8Rf096YptsBe7UtDW4mBPKJPFPv6vd50_iqwu0AQa_5Dw_G83Jg?vid=tt29611136
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0050083/img" tvg-name="12 Angry Men" group-title="Crime" content-type="video",12 Angry Men
+https://stream.fenixhub.online/ff/r/hf_JdabNzzd5swEM1nKaFW5wfq0N_yMpCeWnPSM2oS8WHBpgkbXbdqqr-jip_yCQUb3hnGa2s97lOeUze-T7JPfgk0BrdQ1S2k?vid=tt0050083
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0120586/img" tvg-name="American History X" group-title="Crime" content-type="video",American History X
 https://stream.fenixhub.online/ff/r/hf_q3N2U6K9c9_AS7szoA1uYD0iiHXt2j-MBRPz-DbslxuaNTTn4bZEtZ9cxiI-7JZoAEom5QEroJWvbEcv0HNgKWKRis1kbJM?vid=tt0120586
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0119488/img" tvg-name="L.A. Confidential" group-title="Crime" content-type="video",L.A. Confidential
 https://stream.fenixhub.online/ff/r/hf_Zo9VBrJfrwdmFqUqARAzb3PhFY4o6IqA21_-VQo5qTHX9bpin0t7kQzL-P44BerMTmDELSsntiZ0KAibqh6fJ2pO-Q?vid=tt0119488
-#EXTINF:6660 tvg-logo="https://image.tmdb.org/t/p/w500/lNyuX5XibtzRImuhACGy42jHXIs.jpg" tvg-name="O Profissional" group-title="Crime" content-type="video",O Profissional (1h 51m)
-https://stream.fenixhub.online/ff/r/hf_pRhbjR26Sia1AOdK2GMGHnBuiFwMhkQFAb0oOREEWOxKtiJp2Yg4PQ9xqW1W1a3onwyD8aD3wfofSonwKPqCXyWomgWeo54g2xyB?vid=tt0110413
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0327056/img" tvg-name="Mystic River" group-title="Crime" content-type="video",Mystic River
+https://stream.fenixhub.online/ff/r/hf_dhEK9VeDNn941H7tSZeiZXNj0kwxhzlLkQum1eCbxP7Bd1gxG5aZ24SWaeM3S704r51KdyVykBzCGLaQR7Y_rM86Ug?vid=tt0327056
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt30144839/img" tvg-name="One Battle After Another" group-title="Crime" content-type="video",One Battle After Another
+https://stream.fenixhub.online/ff/r/hf_4HDs7UUTzEHbFAQKBIaK3b4xAGMC88072Q7WVZ_bb3JldlM_EZCpXkWXjymUPPoUYLG_CBSOOkOtReP_OMhKapVP7zPM0aPsz8lRAg?vid=tt30144839
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt34385689/img" tvg-name="Paper Tiger" group-title="Crime" content-type="video",Paper Tiger
+https://stream.fenixhub.online/ff/r/bKAxH3plieDjPY9ofn4APNSCjBGelsZ_NmJKd9f_R81_393cVIeIcemJNFQdpCOBVqNcG2t_yvIjZMJKHy7AdUJAsJjV_J5AFNdrpg_D_X-WNQTR98QdsBnY3ZSZYlGjj_hbPXFAXcWxtntP4CM4azAYDkYIjiCK64aZi6jVT-_BIdIk1uCzcpsD5g/m?vid=tt34385689
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0086250/img" tvg-name="Scarface" group-title="Crime" content-type="video",Scarface
+https://stream.fenixhub.online/ff/r/hf_qPtbRlBNYj1-hHlPBW4bWVMjDXnSqjZenGQE5OjUYljjm6AilNfJCaGaIHevYUb9Y66_bk5VK99RZmc2A03bojdYOw?vid=tt0086250
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0468569/img" tvg-name="The Dark Knight" group-title="Crime" content-type="video",The Dark Knight
+https://stream.fenixhub.online/ff/r/hf_KSqbm_yIz8ggnOX2WUrNX94mfxYUKCzs1Cj9TNnwMR1Qs4ceRJ6xEDXhzISGqxTGAM2hUR1P-ejBGYVkmUEI2tkYl6EYTLm9f8Q?vid=tt0468569
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt7395114/img" tvg-name="The Devil All the Time" group-title="Crime" content-type="video",The Devil All the Time
 https://stream.fenixhub.online/ff/r/hf_8CKqZ1mmKFkf5O-kIQ_rhhheKV_dSxFCKHcsddPblV2rehPlCKSvJLrgG3E6GFCHbe4RWXpAyqmpsL9nEfC2H-KNgWXFm0k5wWI?vid=tt7395114
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt27847051/img" tvg-name="The Secret Agent" group-title="Crime" content-type="video",The Secret Agent
+https://stream.fenixhub.online/ff/r/hf_vUCusbwWyaNjIv1tcrj9Z5bfpP8j5W9jTNG_b0Ks_zDMCBtQ0rmMM5or89Qs_zHFVxvNW4EDWRPHnZCCUKmGXIFjx2v9NVxFEGh-7g?vid=tt27847051
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0840361/img" tvg-name="The Town" group-title="Crime" content-type="video",The Town
 https://stream.fenixhub.online/ff/r/hf_hrxWH0km4Z9Xb5UZqx78s0Oyb-qeNsE-c2IxPWSiR3i9xH-oDNSxRf_aY4irekpDwsxgDLzb8c0Co3ngBj085ISQyq7AoMie6jY?vid=tt0840361
-#EXTINF:6900 tvg-logo="https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg" tvg-name="Tigre de Papel" group-title="Crime" content-type="video",Tigre de Papel (1h 55m)
-https://stream.fenixhub.online/ff/r/bKAxH3plieDjPY9ofn4APNSCjBGelsZ_NmJKd9f_R81_393cVIeIcemJNFQdpCOBVqNcG2t_yvIjZMJKHy7AdUJAsJjV_J5AFNdrpg_D_X-WNQTR98QdsBnY3ZSZYlGjj_hbPXFAXcWxtntP4CM4azAYDkYIjiCK64aZi6jVT-_BIdIk1uCzcpsD5g/m?vid=tt34385689
-#EXTINF:9420 tvg-logo="https://image.tmdb.org/t/p/w500/jFmlV5vUzOt1PgJ82efOhNsWcWX.jpg" tvg-name="Zodíaco" group-title="Crime" content-type="video",Zodíaco (2h 37m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0114814/img" tvg-name="The Usual Suspects" group-title="Crime" content-type="video",The Usual Suspects
+https://stream.fenixhub.online/ff/r/hf_iUsQCw6crlm8JuAYv4F97GruXbTXNTLE6ckHP2l7EOZPKdzQXIkOlJ6g2GTbHi_TMb1SFHa030WSTx9Jd4nPHuj6WQ?vid=tt0114814
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt32261958/img" tvg-name="Verity" group-title="Crime" content-type="video",Verity
+https://stream.fenixhub.online/ff/r/hf_9yX6Kp-Al82sJM6RgdhnWwNmMwHXzi7WGCHzfoqllt3-iOzMO9vS6s1g3vtwDhvgY8sY-SrcGuaN6EPF_QToqAIrcg?vid=tt32261958
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0443706/img" tvg-name="Zodiac" group-title="Crime" content-type="video",Zodiac
 https://stream.fenixhub.online/ff/r/hf_0wMieW-ZA7GUt54eNX34jGbj1tmR4dwPR0YVrth6RxoAtV9WPmQKhQHNNQFGVlNCpC3DyJf2f3OGvYNiC0l92AaTDQ?vid=tt0443706
-#EXTINF:9300 tvg-logo="https://image.tmdb.org/t/p/w500/66Pj7O90qWce4pYZYKriVkFNcOS.jpg" tvg-name="A Bola Preta" group-title="Drama" content-type="video",A Bola Preta (2h 35m)
-https://stream.fenixhub.online/ff/r/hf_G73P6zTML_IFmbQ49Aa1qyjsCHllWHaSa6Gocw8UED8UzAh0qNOlgzAhQEMRsN5IcGvHh3Bb4dm3GEAG0k8CoMws33b6RcHLGqjF?vid=tt35511966
-#EXTINF:7800 tvg-logo="https://image.tmdb.org/t/p/w500/u9oQTcUTcWxJwv60JkGVjIBzfuB.jpg" tvg-name="A Felicidade Não Se Compra" group-title="Drama" content-type="video",A Felicidade Não Se Compra (2h 10m)
-https://stream.fenixhub.online/ff/r/hf_jB-VJUC3PHkJA-QSWBBlhZHQxJC4umCdDuyQWQ_tG-DZF2k9eApbAbR4uoc6k4L0cK7SPEZZQmFGzUNCqziy0ntjImQ4LNfDZWE2?vid=tt0038650
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt44766123/img" tvg-name="Naza" group-title="Documentário" content-type="video",Naza
+https://stream.fenixhub.online/ff/r/hf_doEJvhJ6I2Cp5VNFi1f-gxBzfVKL-M4nICXzyQpYYZqeJZFV3yCauxhNnc0QM67JnTVklb1vw-W42hSG3Pj31kEMaw?vid=tt44766123
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt38884617/img" tvg-name="'Tis So Sweet" group-title="Drama" content-type="video",'Tis So Sweet
+https://stream.fenixhub.online/ff/r/udV8u1N1-TbunUWfbQAhO0SoyMs-aWfbvFJd6IvN6Ynt3_fkMiLDMpbiPvtxGso8r0Jzj6xwFr50KtRp_kX0Kb8R_BXamqLjrnHbD0HKSTWA6SOEJ17uZwj5AU1Qj7Y?vid=tt38884617
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0087056/img" tvg-name="A Christmas Carol" group-title="Drama" content-type="video",A Christmas Carol
+https://stream.fenixhub.online/ff/r/hf_OTUFkZKnfr_aSXMBzI3FWRVqLyLsZ0XLg2xFl1xwd1xtQkvwO1xDGYjMwi8dWJPbE9NfRGr-J4J9UVn2bihNempgtQ?vid=tt0087056
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt38515310/img" tvg-name="A Dog's Perfect Christmas" group-title="Drama" content-type="video",A Dog's Perfect Christmas
+https://stream.fenixhub.online/ff/r/hf_ZDWyOm-fP3_dr3G0SGWkgbgLxeNDaGmd78ZgoT2ff-m76Ke6XCCT1-_oLxwy9zqDwfjOhfXiNT9OfRJ0sQ1b_ltfkI5LMEwpjcyL?vid=tt38515310
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt30988739/img" tvg-name="Black Bag" group-title="Drama" content-type="video",Black Bag
 https://stream.fenixhub.online/ff/r/hf_HDi3egdHSlrn71PeBf0fX836B9_iyN1hZ6-0MOGCjcwRzOTDgXLfVEruvEPVyjKmWV3sWtT2cJhWRU_DlLsc58MavsN69MpSpLrjyA?vid=tt30988739
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt35410859/img" tvg-name="Fjord" group-title="Drama" content-type="video",Fjord
+https://stream.fenixhub.online/ff/r/M_5RYCHNvP3Q45y-pqNuCEOxSbl86wmVDiHJSuJ-tn34jWPuLuvPGEJ1p3msITre4XMenfpYsqqYUtZBtr9PZlm4JaAXxntPcm4_r2rehKSvWeLDjhNqQgV0praye3w?vid=tt35410859
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt4481414/img" tvg-name="Gifted" group-title="Drama" content-type="video",Gifted
+https://stream.fenixhub.online/ff/r/hf_84PpJLhTSeb8Ysf-d2UchEjATu-3z6JjcOKvbTS3jAgvCVjh_nBlH4VbulyxMKJLQxa27HEZlwbFkQ1bd01QvfdERhqlSS8Vv1gv?vid=tt4481414
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt18382850/img" tvg-name="If I Had Legs I'd Kick You" group-title="Drama" content-type="video",If I Had Legs I'd Kick You
+https://stream.fenixhub.online/ff/r/hf_8LSq7eWHpMyUt4fTESt2NbKaI6mhNCcIoIR40Yh02q7jK-__fISytmgubnN6fUfq1npicS6wEgCwU-udSlfZnUlSNY1LWmDbfKYc?vid=tt18382850
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0038650/img" tvg-name="It's a Wonderful Life" group-title="Drama" content-type="video",It's a Wonderful Life
+https://stream.fenixhub.online/ff/r/hf_jB-VJUC3PHkJA-QSWBBlhZHQxJC4umCdDuyQWQ_tG-DZF2k9eApbAbR4uoc6k4L0cK7SPEZZQmFGzUNCqziy0ntjImQ4LNfDZWE2?vid=tt0038650
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt35511966/img" tvg-name="La bola negra" group-title="Drama" content-type="video",La bola negra
+https://stream.fenixhub.online/ff/r/hf_G73P6zTML_IFmbQ49Aa1qyjsCHllWHaSa6Gocw8UED8UzAh0qNOlgzAhQEMRsN5IcGvHh3Bb4dm3GEAG0k8CoMws33b6RcHLGqjF?vid=tt35511966
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt12747748/img" tvg-name="Leave the World Behind" group-title="Drama" content-type="video",Leave the World Behind
 https://stream.fenixhub.online/ff/r/hf_Fiqt7om3_j2qJoMs1IlQAA3DU5Gfut-38ku46SXpIKgsrhf4A73BXV2vAG0O5GGrShiik0wR5bjJSRIy7vPZRd57OGYl0k6MJBJh?vid=tt12747748
-#EXTINF:7680 tvg-logo="https://image.tmdb.org/t/p/w500/dmnY0Zs8uMSHkMiol7M3xOlvvkK.jpg" tvg-name="Orgulho e Preconceito" group-title="Drama" content-type="video",Orgulho e Preconceito (2h 08m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt8772262/img" tvg-name="Midsommar" group-title="Drama" content-type="video",Midsommar
+https://stream.fenixhub.online/ff/r/hf_2ZIiP2oERtPnDMJelFmUOzgjkDqzYHoEb6t469GsiPq-D1ENOo98vMahUIQPZzg0egq9dmfYP7v6qOVHXLpMoT0fWg?vid=tt8772262
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0110527/img" tvg-name="Miracle on 34th Street" group-title="Drama" content-type="video",Miracle on 34th Street
+https://stream.fenixhub.online/ff/r/hf_5xCY3EHdppm63YGN58Xoc-viz00sPCt5GVyhf1SdddquG_6wA0nRsHEIum047hY-1v-v4fR_ZOzYGk5Oa6nH5VdQ_w?vid=tt0110527
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0457430/img" tvg-name="Pan's Labyrinth" group-title="Drama" content-type="video",Pan's Labyrinth
+https://stream.fenixhub.online/ff/r/hf_LwU1698O9xLDzj328xCbmLHRyejRxNkyA-1M5lOGnNRXEDaxMqoL-iz_1o-Lup2gY4p34CoYCMzntLH_FeKrus1BtvrT1-8?vid=tt0457430
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt37803364/img" tvg-name="Possible Love" group-title="Drama" content-type="video",Possible Love
+https://stream.fenixhub.online/ff/r/hf_WQ7CwMx5qfGNAUcbVxhj_EY444tTJGmYhIDXw01pxkdnTEsknWvw_C4Ng6QgRfAMqJE5NEY9_DQYnT2I6ziyCb8dVA?vid=tt37803364
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt32547691/img" tvg-name="Pressure" group-title="Drama" content-type="video",Pressure
+https://stream.fenixhub.online/ff/r/hf_Pl0NXnvlFy5GOWmGBwUrDXBRsSyww7jZ_K_Ox9O9UO1w0j8Ya5zdaHGvgqYiGIlQamY99fc97yw0pIYE2CUD18mpja4G4Uw?vid=tt32547691
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0414387/img" tvg-name="Pride & Prejudice" group-title="Drama" content-type="video",Pride & Prejudice
 https://stream.fenixhub.online/ff/r/hf_h6QJBQLr-6BMwBkjACbfQKxRK44YyO2XaEG3lWz10QOrAuTFR1NsQ7yckqVTPxctSZgzQdybdC_9mO-1sYHxheNcvz9pxHKn8I8?vid=tt0414387
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0075148/img" tvg-name="Rocky" group-title="Drama" content-type="video",Rocky
+https://stream.fenixhub.online/ff/r/hf_p_vPQanCFjoAcgb5ZJzTS2hz55zaXaeNQdh49xbQb6fLz4BiVTf5dC_wsD8RKru9GIHelAhCZ0IZbKZW10C962NM6sBkE_Jbawh2?vid=tt0075148
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt17351924/img" tvg-name="Saltburn" group-title="Drama" content-type="video",Saltburn
+https://stream.fenixhub.online/ff/r/hf_nDhaHTgvJAXNC3xORXqCZmqR5Wt_71wORNuTj9bfvsZeamzSxuhIHhkxasI0sB7EraHpHuH-9TOaaCmxvx1yIEYG0wcgXwVfpbva?vid=tt17351924
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt13609648/img" tvg-name="Sense and Sensibility" group-title="Drama" content-type="video",Sense and Sensibility
+https://stream.fenixhub.online/ff/r/-wh5q-w4ln1Y75wMf7c4-nKD18ynto4W3yyfyUYSmMCHLswbtgH5YFTI8aowiVP6K91x-xJZ0icmCGNbYU4QP4Uk_KWvzaMWvmhitRyCoo2BKvGVOZ3QccYuKQQw9gc?vid=tt13609648
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt27714581/img" tvg-name="Sentimental Value" group-title="Drama" content-type="video",Sentimental Value
 https://stream.fenixhub.online/ff/r/hf_6T8rVL8TjT7WKgwXgsZcMD5PpdzCkykhzPMCSrejpaPWDIZK1U6Tz_fNA59NIXTkURf60jFFvyEZKHj5KT0hiNpNxIhcBPNfVd60?vid=tt27714581
-#EXTINF:7680 tvg-logo="https://image.tmdb.org/t/p/w500/gMmbJEqEzupp4BYTcRkNsPDPvQE.jpg" tvg-name="Sociedade dos Poetas Mortos" group-title="Drama" content-type="video",Sociedade dos Poetas Mortos (2h 08m)
-https://stream.fenixhub.online/ff/r/hf_MW-4aW9XqovYhpQVlmb3trtLkKwBJdF2ClCavfvzsRLjBBPe6zHUJzlBu-Qrpsp2T5rOUzQE3UmIm8cJoNI1xBtssGY9R0pBXTY?vid=tt0097165
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt37267166/img" tvg-name="The Hunchback, Soul of Paris" group-title="Drama" content-type="video",The Hunchback, Soul of Paris
+https://stream.fenixhub.online/ff/r/hf_KWDwnBHXHlfIwY7YVQvk2v31yBQWcXCqVRtfys7X3L9_3fIYzBVrjN5E-YylYi-2vGC9yiIdHUb--dMSCfje00zf7A?vid=tt37267166
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0380510/img" tvg-name="The Lovely Bones" group-title="Drama" content-type="video",The Lovely Bones
 https://stream.fenixhub.online/ff/r/hf_Uy1kaeNMJrw6ulVE0kfzEDFnsUL1icut3hs1vPK5CRTg6zmr1GqN3-GzMPa1PznDHBZHPRl5JOcatH7t8MTNLeY7deGfsymXpNii?vid=tt0380510
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt36413910/img" tvg-name="The Mosquito Bowl" group-title="Drama" content-type="video",The Mosquito Bowl
+https://stream.fenixhub.online/ff/r/hf_Jy1Jw_-K3FJIifypWaKO88FMy9m4SSPP6c31f9JWrl5l23qOP_ATOtIG-_JYMVUCgt2UxP1qGxvUfiSod4NomDfHLYaSixe-mcBp?vid=tt36413910
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0332280/img" tvg-name="The Notebook" group-title="Drama" content-type="video",The Notebook
+https://stream.fenixhub.online/ff/r/hf_EPZUWW2d0cLE8uGu3xxn-Fdg_yupr3oQd9GaB1CfG3yPQS3SADCjoyn_RTjr60VCnb4tH0hMaWT1_SF5zE3mvmmmnjVxd_6-g-Q?vid=tt0332280
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0482571/img" tvg-name="The Prestige" group-title="Drama" content-type="video",The Prestige
+https://stream.fenixhub.online/ff/r/hf_MDyHO06ABc3IKrZUDNnnZB9XzuYqPxkCt3tItaLgP0vAKApqR9iK3tGHXRjvHzr3Fbrl6U4_Dctq2AhKUIbtRT19QTXjKA4?vid=tt0482571
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0111161/img" tvg-name="The Shawshank Redemption" group-title="Drama" content-type="video",The Shawshank Redemption
+https://stream.fenixhub.online/ff/r/hf_7bXr-zm4Qw9DE26YqKEguvxmRzipu36eWB6gZzQu81gMyQcx5f8vAzPW9giON2a5q63FoE6RjXIEbO0yTdRWPQBOcpMxkA?vid=tt0111161
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt11235772/img" tvg-name="The Voyeurs" group-title="Drama" content-type="video",The Voyeurs
 https://stream.fenixhub.online/ff/r/hf_Uyp-kYKshP81NPI7F1Y14ZPCqme5e_hmpjlVbayPEcfcSztISdhS4htU-OCftCUNee2yD7Gq5lqbq6-vv-S4FihwlQ?vid=tt11235772
-#EXTINF:5940 tvg-logo="https://image.tmdb.org/t/p/w500/42DuIn8shpyDx7DPB2G7szHJG0w.jpg" tvg-name="Uma Pitada de Açúcar" group-title="Drama" content-type="video",Uma Pitada de Açúcar (1h 39m)
-https://stream.fenixhub.online/ff/r/udV8u1N1-TbunUWfbQAhO0SoyMs-aWfbvFJd6IvN6Ynt3_fkMiLDMpbiPvtxGso8r0Jzj6xwFr50KtRp_kX0Kb8R_BXamqLjrnHbD0HKSTWA6SOEJ17uZwj5AU1Qj7Y?vid=tt38884617
-#EXTINF:6300 tvg-logo="https://image.tmdb.org/t/p/w500/iVvFVBcdUMPgPCnLFICzBEwZxgZ.jpg" tvg-name="O Grinch" group-title="Família" content-type="video",O Grinch (1h 45m)
-https://stream.fenixhub.online/ff/r/hf_anTOpToLunDFZpjOjoc4JwUb7yjo5RyU0J-uyPzX3b-tbbD4vIq66VxF_axw0uen5wLMJZNUXooCkwkDNZaJsPKTwIrmaL0?vid=tt0170016
-#EXTINF:4860 tvg-logo="https://image.tmdb.org/t/p/w500/686F0CEPmI4ZXjFbWtIHQOBwnfI.jpg" tvg-name="Toy Story: Um Mundo de Aventuras" group-title="Família" content-type="video",Toy Story: Um Mundo de Aventuras (1h 21m)
-https://stream.fenixhub.online/ff/r/uTIPK8ibzZTQmEL2xAL-L9KE5Z1RzLiC4nhRW3hwVN5xFJ389Ci_xEY4XjWwDjwgbJ0S9CCKy6MGSAQlznt9QiIKlHKqLATXOAYmIFJgdTPBXO5ptB9Nv4PK64EuISY?vid=tt0114709
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt31434030/img" tvg-name="Dracula" group-title="Fantasia" content-type="video",Dracula
 https://stream.fenixhub.online/ff/r/hf_9yyhJycfPIo_f7COp23mrNU3rbVcod3xv60BF_pagt0Aa0BE_6by4p8xYKBZmnWmT8h0jvlTEneHzRvau4llkYnB3CkSR7mw4a-LYA?vid=tt31434030
-#EXTINF:7080 tvg-logo="https://image.tmdb.org/t/p/w500/5hMcZCR8qpJzeebm38Zi68XwcoA.jpg" tvg-name="O Labirinto do Fauno" group-title="Fantasia" content-type="video",O Labirinto do Fauno (1h 58m)
-https://stream.fenixhub.online/ff/r/hf_LwU1698O9xLDzj328xCbmLHRyejRxNkyA-1M5lOGnNRXEDaxMqoL-iz_1o-Lup2gY4p34CoYCMzntLH_FeKrus1BtvrT1-8?vid=tt0457430
-#EXTINF:7020 tvg-logo="https://image.tmdb.org/t/p/w500/y5ibL0vFnzsRiIHosw0WOfHtIj1.jpg" tvg-name="Blade Runner: O Caçador de Andróides" group-title="Ficção científica" content-type="video",Blade Runner: O Caçador de Andróides (1h 57m)
-https://stream.fenixhub.online/ff/r/hf_u0gxzTQFaDrI8kRNimzrdzAPoVWrUfoSRK829tydGqdDjfbindcNFEZYxO-rwINN8UBZz69jNdFKciP8mLoe0tu0rmKRUhM?vid=tt0083658
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt26584495/img" tvg-name="Companion" group-title="Ficção científica" content-type="video",Companion
 https://stream.fenixhub.online/ff/r/hf_4bEr-c76O-DTweJNjTt4GF6KNvPxfMtAO7P8SSkvwWT8z7mzzYpzqqdc4a1YAPF92IaqvyByFclpI0bDJzekjlCINkF-mx5LpJtnaQ?vid=tt26584495
-#EXTINF:9420 tvg-logo="https://image.tmdb.org/t/p/w500/2i8uru7rlbHKaoIbC2V4FZLT7uW.jpg" tvg-name="Devoradores de Estrelas" group-title="Ficção científica" content-type="video",Devoradores de Estrelas (2h 37m)
-https://stream.fenixhub.online/ff/r/yO7_AonNubaH19iSbYAlayP5U5DWtNS00SyfK9QZIKxxvwYwGwK53hHTWIJLeX3boSlEXFxgxG-amcyChY2G_9zJ3NZfWcFnBw4zbXABwYwc3pIxcla-35i85bwvwvM?vid=tt12042730
-#EXTINF:9300 tvg-logo="https://image.tmdb.org/t/p/w500/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg" tvg-name="Duna" group-title="Ficção científica" content-type="video",Duna (2h 35m)
-https://stream.fenixhub.online/ff/r/hf_BvDm0ROlkacFTkl8_LwDy1n7GQngEDgJLEIoNOxCwJx0v6iGDmxx73YkGVNRP0xbzs2weRKS_QCuyh8Jww3Hwsm0LI5ASb8?vid=tt1160419
-#EXTINF:9960 tvg-logo="https://image.tmdb.org/t/p/w500/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg" tvg-name="Duna: Parte Dois" group-title="Ficção científica" content-type="video",Duna: Parte Dois (2h 46m)
-https://stream.fenixhub.online/ff/r/tIap1GmJ_sYb8Q1UzuFmC_uwEpStUwAPFHl_indO63Tim45XGq6FDh-dIQjqXrJDlPAL3jA5y17UCO10qUpVtcnYe8n5pf6M9PBMhNF4D5p-mNBbuqwC73ZCrdIzHBo?vid=tt15239678
-#EXTINF:9420 tvg-logo="https://image.tmdb.org/t/p/w500/yfWe8Vaac8b8f9dagmzBWOroUcg.jpg" tvg-name="Hope: O Primeiro Impacto" group-title="Ficção científica" content-type="video",Hope: O Primeiro Impacto (2h 37m)
-https://stream.fenixhub.online/ff/r/hf_ArU1L7xxINAHMbYRitNE6YjDx9gw_2osgbwxjc_oP9NT86gOocduemH3vsI1yQlhk572VpdTgDQo1Uq2ny25hE_I2w?vid=tt27369017
-#EXTINF:8520 tvg-logo="https://image.tmdb.org/t/p/w500/l6jn53LMu07uPt8A42JWIKi1Beb.jpg" tvg-name="Jogos Vorazes" group-title="Ficção científica" content-type="video",Jogos Vorazes (2h 22m)
-https://stream.fenixhub.online/ff/r/NLpCHoPpj6L74HDc6w4mFMTS-SFs7SXg89fqKBhqTD9O7Wr1dZ9khDZCWQa1azXnrqC8wls_PzufKCa3vteIAnsOqQPe2Q6mD22Ezos7AvslNqsQXktczyTP4blco_c?vid=tt1392170
-#EXTINF:7500 tvg-logo="https://image.tmdb.org/t/p/w500/t2fanPUgCGty1tmU9t3jtYEOEMS.jpg" tvg-name="O Quinto Elemento" group-title="Ficção científica" content-type="video",O Quinto Elemento (2h 05m)
-https://stream.fenixhub.online/ff/r/hf_3jU1WM1LM5ADt7o5-sEXPCuzDANqB_rcDWCtDl__2lUHFCZQy1w1XYzTkBcYbW7sekVRhHl359fcvby6-cBme3ZMtGr4c0iJ1BQ?vid=tt0119116
-#EXTINF:8580 tvg-logo="https://image.tmdb.org/t/p/w500/PtSapjHdDjlVcsqdEo0u7rDE6i.jpg" tvg-name="Os Vingadores: The Avengers" group-title="Ficção científica" content-type="video",Os Vingadores: The Avengers (2h 23m)
-https://stream.fenixhub.online/ff/r/Qm9slGuB8GAZWlhO7xecdoEangV2rlZ1V72aCmSIwygH9cDFbkceE9014Iv0I7rFXmlfc18ZMbHA8Y-rzE1FSLbADU1aeTAhhQDkcif-jq1Gr6CaKY1OWAEuG9hFjTGlrrM7JT6MUfk8QQd3p43BHDUAjv4Ln-_8gYB5s6UTuaI33iu1mlX6rviG?vid=tt0848228
-#EXTINF:6900 tvg-logo="https://image.tmdb.org/t/p/w500/8F2vIxWycANHW763lnx2hJVtjDC.jpg" tvg-name="Quarteto Fantástico: Primeiros Passos" group-title="Ficção científica" content-type="video",Quarteto Fantástico: Primeiros Passos (1h 55m)
-https://stream.fenixhub.online/ff/r/hf_JIk11DTdSK1uX6bsVlmpVwbjYXs3YKbnam6K_aj9hJktd43dsU3RcV7-6TZLCXWvcWpSwwULd0l-TVh8_xYX7qqzJ9YGWQx_AKDg?vid=tt10676052
-#EXTINF:8640 tvg-logo="https://image.tmdb.org/t/p/w500/czKpsvSmpzMoOuuJXGjBHMoH1qq.jpg" tvg-name="X-Men: Apocalipse" group-title="Ficção científica" content-type="video",X-Men: Apocalipse (2h 24m)
-https://stream.fenixhub.online/ff/r/hf_i3Wd2dQD4iltjtsml0R_lClaCuTh5BqWDoZpMplyD6NfzP_G3F9jN01YblrDvO99HIwqbXeqzc-JrRiHxacgJ1l7ct7MSGA?vid=tt3385516
-#EXTINF:7740 tvg-logo="https://image.tmdb.org/t/p/w500/zTCY09GmAd3ZtIIiOTs2sqfVoLG.jpg" tvg-name="The Mosquito Bowl" group-title="Guerra" content-type="video",The Mosquito Bowl (2h 09m)
-https://stream.fenixhub.online/ff/r/hf_Jy1Jw_-K3FJIifypWaKO88FMy9m4SSPP6c31f9JWrl5l23qOP_ATOtIG-_JYMVUCgt2UxP1qGxvUfiSod4NomDfHLYaSixe-mcBp?vid=tt36413910
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt0086879/img" tvg-name="Amadeus" group-title="História" content-type="video",Amadeus
+https://stream.fenixhub.online/ff/r/hf_zufyRA3HyuCGsdQ72pgpcdh3iLNo0c30ymlMZ2mTWhrgxO1FodIQSblBCG16keySooZuNnlhMpg9wU5Ux9c610GbWmFbWvRv2UI?vid=tt0086879
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt11378946/img" tvg-name="Michael" group-title="História" content-type="video",Michael
+https://stream.fenixhub.online/ff/r/nsnSgB7YJA0M_O8d-js_CI_leOwbADXeTqz-0oQY8v-TvTU4HMF4vtF8sRhe_lJMoW1F5Eh5LtokKc8ES9vqq-5KFQJuz9ZFIAWldKnSXoOrT4n3WgVZdT0-yFNGb4o?vid=tt11378946
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt34206385/img" tvg-name="Primetime" group-title="História" content-type="video",Primetime
+https://stream.fenixhub.online/ff/r/haDIBXw-8sSarRFVVj2Px8haltCzck-91DScvPr12wM9ldg5m_7q8_HJaSz3MV0I7gZL4u00HAqjDe6izPx4PA0kyUYVclF7uwAPagHEV9Lv97Sx5Ps7dC5CZ38cy20hVHbTxr0NaJcldx-5zXIyqA3uMnB5uSvMr_e-6SWL79N5dQb4NAiBts9KQA/m?vid=tt34206385
 #EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt7599146/img" tvg-name="Sound of Freedom" group-title="História" content-type="video",Sound of Freedom
 https://stream.fenixhub.online/ff/r/hf_uSxCx6PUUt2inyU-uT-tYpwsKQ3wSxB1CKuglYTneq34gFz5RK9a9k_wBJHfNDez8wt2V5LQnXvxT0oHbuiXxZ0oPg?vid=tt7599146
-#EXTINF:7560 tvg-logo="https://image.tmdb.org/t/p/w500/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg" tvg-name="Em Nome de Outro" group-title="Mistério" content-type="video",Em Nome de Outro (2h 06m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt33095251/img" tvg-name="Tony" group-title="História" content-type="video",Tony
+https://stream.fenixhub.online/ff/r/hf_dIKTIQn44Qz98Kle958waq81Nac3pzfoV6LuK6XAzGt8IdRSzzYyzmXMrz7u1ftQZ3kWJpogToIEQBkK33sG8_BcquSuhPe2zUA?vid=tt33095251
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt6933238/img" tvg-name="Unabomber" group-title="História" content-type="video",Unabomber
+https://stream.fenixhub.online/ff/r/hf_XuRPJc08xMkIfZ97iFytmbyuIGXNSy7SaqU3-D7UGPZ9Eebi-TgJWxIZyuigdG57P761Cx6oolvWvESaKsn3DLdzXw?vid=tt6933238
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt38973703/img" tvg-name="En nombre de otro" group-title="Suspense" content-type="video",En nombre de otro
 https://stream.fenixhub.online/ff/r/F8W7I8rV8cuIItksID7xGQYJJftDzCNV1oCXknl5wDb_sUQ_ycIyUIE_zndA5xx5vDnyFSa98S00ChxWIwAXFvOI5fUJnmfZ6PnDXBZKA5Um61CYpoPMFxRsuHN0Dv4?vid=tt38973703
-#EXTINF:7380 tvg-logo="https://image.tmdb.org/t/p/w500/hO6k34ZNDwWzgcnzFbqYf2Rjg5W.jpg" tvg-name="Diário de uma Paixão" group-title="Romance" content-type="video",Diário de uma Paixão (2h 03m)
-https://stream.fenixhub.online/ff/r/hf_EPZUWW2d0cLE8uGu3xxn-Fdg_yupr3oQd9GaB1CfG3yPQS3SADCjoyn_RTjr60VCnb4tH0hMaWT1_SF5zE3mvmmmnjVxd_6-g-Q?vid=tt0332280
-#EXTINF:6540 tvg-logo="https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg" tvg-name="Protegendo Estrelas" group-title="Romance" content-type="video",Protegendo Estrelas (1h 49m)
-https://stream.fenixhub.online/ff/r/hf_P6xWrPhvEv-epXIsb0ZaTwf-1hI9G_XsmuaEpzZSOEeaz0nt7zLoGodjpvf4qYkRE8rBKB4f091YXQxtZKpHU8HnUZIq5ZWVCDo?vid=tt6611324
-#EXTINF:6360 tvg-logo="https://image.tmdb.org/t/p/w500/66fDoNVCtPrP6jIqMpV1sUEcciw.jpg" tvg-name="Dentro da Baleia" group-title="Suspense" content-type="video",Dentro da Baleia (1h 46m)
-https://stream.fenixhub.online/ff/r/pbSWA42wFAHiRUciUuCoqpct4MXHfyLQDY7nK-cUM0jP1UbAjM2aGUHPRDqNeszpqwR8CemXECwqBOG83hlenZ5Y104dvI_LPhMD5QfoCuZ0RfEtGEjQUC2U23An7j8?vid=tt28535715
 #EXTINF:9240 tvg-logo="https://image.tmdb.org/t/p/w500/tptjnB2LDbuUWya9Cx5sQtv5hqb.jpg" tvg-name="Pulp Fiction: Tempo de Violência" group-title="Suspense" content-type="video",Pulp Fiction: Tempo de Violência (2h 34m)
 https://stream.fenixhub.online/ff/r/hf_QDQ2SlHN7Zpfz79Wgjnehc9NPrlawZt-o6RDbwjiGjVazFQv4juTkq_ThOer5704hgVnGH5ehndYhEtiVJR448J-ewBKpzT_9hk?vid=tt0110912
-#EXTINF:7020 tvg-logo="https://image.tmdb.org/t/p/w500/otNvEdwTLDTWDSnfsliv1LmlrWs.jpg" tvg-name="A Morte do Demônio: Em Chamas" group-title="Terror" content-type="video",A Morte do Demônio: Em Chamas (1h 57m)
-https://stream.fenixhub.online/ff/r/hf__mda9wQezwEvOWQSfH7nVF2O-wZjILw4I8nrU7luwTh1Ye_QPCMMEq5kMwiBfASsTsAxHH9Yb-GZmAAoaz0_JXGacsK_bLU?vid=tt31170389
-#EXTINF:6540 tvg-logo="https://image.tmdb.org/t/p/w500/dqvHs2YXks989ScXvsngbqAeBHX.jpg" tvg-name="Cara-de-Barro" group-title="Terror" content-type="video",Cara-de-Barro (1h 49m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt26657236/img" tvg-name="Backrooms" group-title="Terror" content-type="video",Backrooms
+https://stream.fenixhub.online/ff/r/wFbGAnwrTMoMeEg4G_r6Oo65U2nHX3s4lea1gaxDDuJZLfWTM72FU26JkMXzdwJ2bEuxXxfcLtkwzOiB-b4ON8UdMTBYfac4PKF5EPhyzTk2-HNdxLPbR4EdwJnlwec?vid=tt26657236
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt9213874/img" tvg-name="Breeder" group-title="Terror" content-type="video",Breeder
+https://stream.fenixhub.online/ff/r/hf_Tk_tN1XuGZuG1n4umzn1KEyYknz6MqOJRfoxwmRKs_6irpPkNVeavgcBhlKRVIEDVGaHuEQe5SmqsH1rStkdwGR-AbN0d3T28Bk?vid=tt9213874
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt34890576/img" tvg-name="Clayface" group-title="Terror" content-type="video",Clayface
 https://stream.fenixhub.online/ff/r/0g_pKQR3shFVxOF8JIBzexQWiM7b7pRaAYeG2TQJDl_C5pgUSuvq3AhF4jUWei2OBVCdWdPHAuIr2WkB_bjjqojBvR0cePzbExTm2XZY4ZmvCqI3dUg4wS2gcM9eU1Q?vid=tt34890576
-#EXTINF:8880 tvg-logo="https://image.tmdb.org/t/p/w500/hR4dXPlWq5Nekwjqbp3gFGeiiZS.jpg" tvg-name="Midsommar: O Mal Não Espera a Noite" group-title="Terror" content-type="video",Midsommar: O Mal Não Espera a Noite (2h 28m)
-https://stream.fenixhub.online/ff/r/hf_2ZIiP2oERtPnDMJelFmUOzgjkDqzYHoEb6t469GsiPq-D1ENOo98vMahUIQPZzg0egq9dmfYP7v6qOVHXLpMoT0fWg?vid=tt8772262
-#EXTINF:6540 tvg-logo="https://image.tmdb.org/t/p/w500/k8o9SAPxgSxmMCVhEdwSx3ctmd9.jpg" tvg-name="Obsessão" group-title="Terror" content-type="video",Obsessão (1h 49m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt31170389/img" tvg-name="Evil Dead Burn" group-title="Terror" content-type="video",Evil Dead Burn
+https://stream.fenixhub.online/ff/r/hf__mda9wQezwEvOWQSfH7nVF2O-wZjILw4I8nrU7luwTh1Ye_QPCMMEq5kMwiBfASsTsAxHH9Yb-GZmAAoaz0_JXGacsK_bLU?vid=tt31170389
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt37287335/img" tvg-name="Obsession" group-title="Terror" content-type="video",Obsession
 https://stream.fenixhub.online/ff/r/_H33Hcm8uwnocFl9aOvbBmt-vxjwOJ8v-Fa9b3CHvf2LO-Ht5LnWOTuCka9ykxd-2CGFN7ZEvUPhqqkr_O8oxbXkRszDvIE3Zy3k81IduZ8kOd9u-BZQ0Rd4v9BINuk?vid=tt37287335
-#EXTINF:6120 tvg-logo="https://image.tmdb.org/t/p/w500/PknxspZqEf739GAC4L50jF9aNv.jpg" tvg-name="Psicopata Vitoriana" group-title="Terror" content-type="video",Psicopata Vitoriana (1h 42m)
+#EXTINF:-1 tvg-logo="https://images.metahub.space/poster/small/tt34374553/img" tvg-name="Victorian Psycho" group-title="Terror" content-type="video",Victorian Psycho
 https://stream.fenixhub.online/ff/r/IFyKR9rUNv_tMTdpd5TIcj52Iloa0iACCKmgbMOt5iDXgnDygwAq1oEy1zinzssqSOLfDI6qJXC2aoQ7YkOEpoPwPzLfU6mXv-zlr7TV2SW3bro3YTYGXXbmfLxTl72vmdk3dGDiIL42JR_GpMRFIb938xHpjeHm-MY6LFPGvYtRmD33smZUtFnGCg/m?vid=tt34374553
-#EXTINF:5640 tvg-logo="https://image.tmdb.org/t/p/w500/AvyELIxZaRnctGLp1rOqbNbXxP8.jpg" tvg-name="Resident Evil" group-title="Terror" content-type="video",Resident Evil (1h 34m)
-https://stream.fenixhub.online/ff/r/hf_4VAVuSeQVuoK3OWmnaPOudMnNYUb_lat8aq9070S_wUNBhJIchjfJ8LKoPCgy_Zfy6lIk_daLTaVIPSdVDpknFeyfUFW3HU?vid=tt35538033
