@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 222 filmes.
+Estado anterior: 296 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -31,60 +31,51 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 220
-Resolvendo streams de 380 filmes (audio: dublado)...
+Links reaproveitados do estado: 294
+Resolvendo streams de 306 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/380 (com link: 23)
-  ... 50/380 (com link: 25)
-  ... 75/380 (com link: 29)
-  ... 100/380 (com link: 35)
-  ... 125/380 (com link: 43)
-  ... 150/380 (com link: 45)
-  ... 175/380 (com link: 49)
-  ... 200/380 (com link: 54)
-  ... 225/380 (com link: 55)
-  ... 250/380 (com link: 56)
-  ... 275/380 (com link: 60)
-  ... 300/380 (com link: 62)
-  ... 325/380 (com link: 63)
-  ... 350/380 (com link: 64)
-  ... 375/380 (com link: 71)
-  ... 380/380 (com link: 76)
-Filmes com link escolhido: 76 / 380  (fontes: {'fenix': 76})
+  ... 25/306 (com link: 21)
+  ... 50/306 (com link: 28)
+  ... 75/306 (com link: 35)
+  ... 100/306 (com link: 36)
+  ... 125/306 (com link: 54)
+  ... 150/306 (com link: 63)
+  ... 175/306 (com link: 72)
+  ... 200/306 (com link: 74)
+  ... 225/306 (com link: 74)
+  ... 250/306 (com link: 75)
+  ... 275/306 (com link: 75)
+  ... 300/306 (com link: 75)
+  ... 306/306 (com link: 76)
+Filmes com link escolhido: 76 / 306  (fontes: {'fenix': 76})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Dune
   [teste falhou] I Play Rocky
   [teste falhou] Elf
   [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] The Grinch
-  [teste falhou] The Avengers
-Links testados: 38 | ok: 32 | falhas: 6
-  [falhou teste] Dune - fora da lista nesta rodada (1/3)
-  [falhou teste] I Play Rocky - fora da lista nesta rodada (1/3)
-  [falhou teste] Elf - fora da lista nesta rodada (1/3)
-  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (1/3)
-  [removido] The Grinch (3 falhas)
-  [removido] The Avengers (3 falhas)
-  [removido] The Grinch (sumiu 3 rodadas)
-  [removido] The Avengers (sumiu 3 rodadas)
+  [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
+Links testados: 28 | ok: 25 | falhas: 3
+  [falhou teste] I Play Rocky - fora da lista nesta rodada (2/3)
+  [falhou teste] Elf - fora da lista nesta rodada (2/3)
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
+  [removido] The Noel Diary (sumiu 3 rodadas)
+  [removido] Willy Wonka & the Chocolate Factory (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 292  |  Categorias: 13  |  Fontes: {'fenix': 290, '?': 2}
-   - Animação                     19
-   - Aventura                     23
-   - Ação                         97
-   - Comédia                      48
-   - Crime                        28
+Filmes: 367  |  Categorias: 13  |  Fontes: {'fenix': 367}
+   - Animação                     25
+   - Aventura                     29
+   - Ação                         116
+   - Comédia                      62
+   - Crime                        38
    - Documentário                 2
-   - Drama                        45
+   - Drama                        56
    - Fantasia                     4
    - Ficção científica            1
-   - História                     14
-   - Mistério                     1
+   - História                     19
+   - Mistério                     2
    - Suspense                     1
-   - Terror                       9
+   - Terror                       12
 ================================================================
 SS IPTV: tamanho dos blocos -> Medio (a lista ja traz #EXTSIZE:medium)
 ================================================================
