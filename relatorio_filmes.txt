@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 171 filmes.
+Estado anterior: 222 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -31,76 +31,60 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 169
-Resolvendo streams de 431 filmes (audio: dublado)...
+Links reaproveitados do estado: 220
+Resolvendo streams de 380 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/431 (com link: 22)
-  ... 50/431 (com link: 27)
-  ... 75/431 (com link: 36)
-  ... 100/431 (com link: 42)
-  ... 125/431 (com link: 44)
-  ... 150/431 (com link: 44)
-  ... 175/431 (com link: 46)
-  ... 200/431 (com link: 47)
-  ... 225/431 (com link: 49)
-  ... 250/431 (com link: 50)
-  ... 275/431 (com link: 51)
-  ... 300/431 (com link: 52)
-  ... 325/431 (com link: 54)
-  ... 350/431 (com link: 56)
-  ... 375/431 (com link: 56)
-  ... 400/431 (com link: 58)
-  ... 425/431 (com link: 58)
-  ... 431/431 (com link: 58)
-Filmes com link escolhido: 58 / 431  (fontes: {'fenix': 58})
+  ... 25/380 (com link: 23)
+  ... 50/380 (com link: 25)
+  ... 75/380 (com link: 29)
+  ... 100/380 (com link: 35)
+  ... 125/380 (com link: 43)
+  ... 150/380 (com link: 45)
+  ... 175/380 (com link: 49)
+  ... 200/380 (com link: 54)
+  ... 225/380 (com link: 55)
+  ... 250/380 (com link: 56)
+  ... 275/380 (com link: 60)
+  ... 300/380 (com link: 62)
+  ... 325/380 (com link: 63)
+  ... 350/380 (com link: 64)
+  ... 375/380 (com link: 71)
+  ... 380/380 (com link: 76)
+Filmes com link escolhido: 76 / 380  (fontes: {'fenix': 76})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Ray Gunn
-  [teste falhou] You Can See Everything
+  [teste falhou] Dune
   [teste falhou] I Play Rocky
-  [teste falhou] Avengers: Endgame
-  [teste falhou] Home Alone
   [teste falhou] Elf
   [teste falhou] The Only Living Pickpocket in New York
   [teste falhou] The Grinch
   [teste falhou] The Avengers
-  [teste falhou] The Santa Clause
-Links testados: 40 | ok: 30 | falhas: 10
-  [removido] Ray Gunn (3 falhas)
-  [removido] You Can See Everything (3 falhas)
-  [removido] I Play Rocky (3 falhas)
-  [removido] Avengers: Endgame (3 falhas)
-  [removido] Home Alone (3 falhas)
-  [removido] Elf (3 falhas)
-  [removido] The Only Living Pickpocket in New York (3 falhas)
-  [falhou teste] The Grinch - fora da lista nesta rodada (2/3)
-  [falhou teste] The Avengers - fora da lista nesta rodada (2/3)
-  [falhou teste] The Santa Clause - fora da lista nesta rodada (1/3)
-  [removido] Ray Gunn (sumiu 3 rodadas)
-  [removido] You Can See Everything (sumiu 3 rodadas)
-  [removido] I Play Rocky (sumiu 3 rodadas)
-  [removido] Avengers: Endgame (sumiu 3 rodadas)
-  [removido] Home Alone (sumiu 3 rodadas)
-  [removido] Elf (sumiu 3 rodadas)
-  [removido] The Only Living Pickpocket in New York (sumiu 3 rodadas)
+Links testados: 38 | ok: 32 | falhas: 6
+  [falhou teste] Dune - fora da lista nesta rodada (1/3)
+  [falhou teste] I Play Rocky - fora da lista nesta rodada (1/3)
+  [falhou teste] Elf - fora da lista nesta rodada (1/3)
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (1/3)
+  [removido] The Grinch (3 falhas)
+  [removido] The Avengers (3 falhas)
+  [removido] The Grinch (sumiu 3 rodadas)
+  [removido] The Avengers (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 219  |  Categorias: 12  |  Fontes: {'fenix': 217, '?': 2}
-   - Animação                     15
-   - Aventura                     18
-   - Ação                         75
-   - Comédia                      37
-   - Crime                        21
-   - Documentário                 1
-   - Drama                        32
-   - Fantasia                     2
+Filmes: 292  |  Categorias: 13  |  Fontes: {'fenix': 290, '?': 2}
+   - Animação                     19
+   - Aventura                     23
+   - Ação                         97
+   - Comédia                      48
+   - Crime                        28
+   - Documentário                 2
+   - Drama                        45
+   - Fantasia                     4
    - Ficção científica            1
-   - História                     10
+   - História                     14
+   - Mistério                     1
    - Suspense                     1
-   - Terror                       6
+   - Terror                       9
 ================================================================
 SS IPTV: tamanho dos blocos -> Medio (a lista ja traz #EXTSIZE:medium)
 ================================================================
