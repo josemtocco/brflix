@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 574 filmes.
+Estado anterior: 595 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -31,42 +31,46 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 558
-Resolvendo streams de 42 filmes (audio: dublado)...
+Links reaproveitados do estado: 582
+Resolvendo streams de 18 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/42 (com link: 13)
-  ... 42/42 (com link: 26)
-Filmes com link escolhido: 26 / 42  (fontes: {'fenix': 26})
+  ... 18/18 (com link: 3)
+Filmes com link escolhido: 3 / 18  (fontes: {'fenix': 3})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
+  [teste falhou] Dune
+  [teste falhou] En nombre de otro
   [teste falhou] The Only Living Pickpocket in New York
-  [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
-Links testados: 34 | ok: 33 | falhas: 1
-  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
-  [removido] Avatar (sumiu 3 rodadas)
-  [removido] Spectre (sumiu 3 rodadas)
-  [removido] Apocalypto (sumiu 3 rodadas)
-  [removido] Sound of Freedom (sumiu 3 rodadas)
-  [removido] A.I. Artificial Intelligence (sumiu 3 rodadas)
+  [teste falhou] Die Hard
+  [teste falhou] Project Hail Mary
+  [teste falhou] Resident Evil
+  [teste falhou] The Polar Express
+Links testados: 40 | ok: 33 | falhas: 7
+  [falhou teste] Dune - fora da lista nesta rodada (1/3)
+  [falhou teste] En nombre de otro - fora da lista nesta rodada (1/3)
+  [removido] The Only Living Pickpocket in New York (3 falhas)
+  [falhou teste] Die Hard - fora da lista nesta rodada (1/3)
+  [falhou teste] Project Hail Mary - fora da lista nesta rodada (1/3)
+  [falhou teste] Resident Evil - fora da lista nesta rodada (1/3)
+  [falhou teste] The Polar Express - fora da lista nesta rodada (1/3)
+  [removido] The Only Living Pickpocket in New York (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 594  |  Categorias: 14  |  Fontes: {'fenix': 583, '?': 11}
-   - Animação                     34
-   - Aventura                     57
-   - Ação                         182
-   - Comédia                      96
-   - Crime                        55
+Filmes: 591  |  Categorias: 13  |  Fontes: {'fenix': 578, '?': 13}
+   - Animação                     33
+   - Aventura                     56
+   - Ação                         179
+   - Comédia                      97
+   - Crime                        56
    - Documentário                 4
    - Drama                        97
    - Fantasia                     4
    - Ficção científica            2
    - História                     37
-   - Mistério                     4
+   - Mistério                     5
    - Romance                      1
-   - Suspense                     1
    - Terror                       20
 ================================================================
 SS IPTV: tamanho dos blocos -> Medio (a lista ja traz #EXTSIZE:medium)
