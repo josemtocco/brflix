@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 551 filmes.
+Estado anterior: 574 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -31,46 +31,39 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 541
-Resolvendo streams de 59 filmes (audio: dublado)...
+Links reaproveitados do estado: 558
+Resolvendo streams de 42 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (12) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/59 (com link: 11)
-  ... 50/59 (com link: 25)
-  ... 59/59 (com link: 28)
-Filmes com link escolhido: 28 / 59  (fontes: {'fenix': 28})
+  ... 25/42 (com link: 13)
+  ... 42/42 (com link: 26)
+Filmes com link escolhido: 26 / 42  (fontes: {'fenix': 26})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] The Odyssey
-  [teste falhou] Home Alone
   [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] Resident Evil
-Links testados: 40 | ok: 36 | falhas: 4
-  [falhou teste] The Odyssey - fora da lista nesta rodada (2/3)
-  [falhou teste] Home Alone - fora da lista nesta rodada (1/3)
-  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (1/3)
-  [falhou teste] Resident Evil - fora da lista nesta rodada (1/3)
-  [removido] X2: X-Men United (sumiu 3 rodadas)
-  [removido] Anatomy of a Fall (sumiu 3 rodadas)
-  [removido] Heretic (sumiu 3 rodadas)
-  [removido] Saltburn (sumiu 3 rodadas)
-  [removido] If I Had Legs I'd Kick You (sumiu 3 rodadas)
+  [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
+Links testados: 34 | ok: 33 | falhas: 1
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
+  [removido] Avatar (sumiu 3 rodadas)
+  [removido] Spectre (sumiu 3 rodadas)
+  [removido] Apocalypto (sumiu 3 rodadas)
+  [removido] Sound of Freedom (sumiu 3 rodadas)
+  [removido] A.I. Artificial Intelligence (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 570  |  Categorias: 14  |  Fontes: {'fenix': 565, '?': 5}
+Filmes: 594  |  Categorias: 14  |  Fontes: {'fenix': 583, '?': 11}
    - Animação                     34
-   - Aventura                     54
-   - Ação                         175
-   - Comédia                      91
-   - Crime                        51
+   - Aventura                     57
+   - Ação                         182
+   - Comédia                      96
+   - Crime                        55
    - Documentário                 4
-   - Drama                        95
+   - Drama                        97
    - Fantasia                     4
    - Ficção científica            2
-   - História                     34
+   - História                     37
    - Mistério                     4
    - Romance                      1
    - Suspense                     1
