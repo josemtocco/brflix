@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 597 filmes.
+Estado anterior: 598 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -31,62 +31,45 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 583
-Resolvendo streams de 17 filmes (audio: dublado)...
+Links reaproveitados do estado: 578
+Resolvendo streams de 22 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
-  ... 17/17 (com link: 5)
-Filmes com link escolhido: 5 / 17  (fontes: {'fenix': 5})
+  [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
+  ... 22/22 (com link: 10)
+Filmes com link escolhido: 10 / 22  (fontes: {'fenix': 10})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Avengers: Endgame
-  [teste falhou] Home Alone
-  [teste falhou] Avengers: Infinity War
+  [teste falhou] Elf
+  [teste falhou] Wildwood
   [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] Die Hard
-  [teste falhou] The Muppet Show
-  [teste falhou] The Holiday
-  [teste falhou] Obsession
-  [teste falhou] The Bodyguard
-  [teste falhou] Resident Evil
-  [teste falhou] Thunderbolts*
-  [teste falhou] Scrooged
-  [teste falhou] Klaus
-Links testados: 40 | ok: 27 | falhas: 13
-  [falhou teste] Avengers: Endgame - fora da lista nesta rodada (1/3)
-  [falhou teste] Home Alone - fora da lista nesta rodada (1/3)
-  [falhou teste] Avengers: Infinity War - fora da lista nesta rodada (1/3)
-  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
-  [removido] Die Hard (3 falhas)
-  [falhou teste] The Muppet Show - fora da lista nesta rodada (1/3)
-  [falhou teste] The Holiday - fora da lista nesta rodada (1/3)
-  [falhou teste] Obsession - fora da lista nesta rodada (2/3)
-  [falhou teste] The Bodyguard - fora da lista nesta rodada (1/3)
-  [removido] Resident Evil (3 falhas)
-  [falhou teste] Thunderbolts* - fora da lista nesta rodada (1/3)
-  [falhou teste] Scrooged - fora da lista nesta rodada (1/3)
-  [falhou teste] Klaus - fora da lista nesta rodada (1/3)
-  [removido] Die Hard (sumiu 3 rodadas)
-  [removido] Resident Evil (sumiu 3 rodadas)
-  [removido] Godzilla (sumiu 3 rodadas)
-  [removido] The Lovely Bones (sumiu 3 rodadas)
+  [teste falhou] Project Hail Mary
+  [teste falhou] Home Alone 2: Lost in New York
+Links testados: 39 | ok: 34 | falhas: 5
+  [falhou teste] Elf - fora da lista nesta rodada (1/3)
+  [falhou teste] Wildwood - fora da lista nesta rodada (1/3)
+  [removido] The Only Living Pickpocket in New York (3 falhas)
+  [falhou teste] Project Hail Mary - fora da lista nesta rodada (1/3)
+  [falhou teste] Home Alone 2: Lost in New York - fora da lista nesta rodada (1/3)
+  [removido] The Only Living Pickpocket in New York (sumiu 3 rodadas)
+  [removido] Eddington (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 587  |  Categorias: 14  |  Fontes: {'fenix': 575, '?': 12}
-   - Animação                     33
-   - Aventura                     57
-   - Ação                         175
-   - Comédia                      91
+Filmes: 602  |  Categorias: 14  |  Fontes: {'fenix': 583, '?': 19}
+   - Animação                     34
+   - Aventura                     54
+   - Ação                         183
+   - Comédia                      96
    - Crime                        55
-   - Documentário                 6
-   - Drama                        98
+   - Documentário                 7
+   - Drama                        99
    - Fantasia                     4
    - Ficção científica            2
    - História                     39
    - Mistério                     5
    - Romance                      1
    - Suspense                     1
-   - Terror                       20
+   - Terror                       22
 ================================================================
 SS IPTV: tamanho dos blocos -> Medio (a lista ja traz #EXTSIZE:medium)
 ================================================================
