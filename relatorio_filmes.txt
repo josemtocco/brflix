@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 606 filmes.
+Estado anterior: 603 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -16,13 +16,13 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=100 -> total 150
   cinemeta skip=150 -> total 199
   cinemeta skip=200 -> total 249
-  cinemeta skip=250 -> total 295
-  cinemeta skip=300 -> total 344
-  cinemeta skip=350 -> total 394
-  cinemeta skip=400 -> total 444
-  cinemeta skip=450 -> total 494
-  cinemeta skip=500 -> total 543
-  cinemeta skip=550 -> total 591
+  cinemeta skip=250 -> total 296
+  cinemeta skip=300 -> total 346
+  cinemeta skip=350 -> total 396
+  cinemeta skip=400 -> total 446
+  cinemeta skip=450 -> total 496
+  cinemeta skip=500 -> total 546
+  cinemeta skip=550 -> total 594
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -34,37 +34,47 @@ Buscando detalhes e imdb_id de 600 filmes...
 Links reaproveitados do estado: 585
 Resolvendo streams de 15 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
   ... 15/15 (com link: 3)
 Filmes com link escolhido: 3 / 15  (fontes: {'fenix': 3})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] The Odyssey
-  [teste falhou] 'Tis So Sweet
+  [teste falhou] Dune
+  [teste falhou] Elf
+  [teste falhou] Clayface
   [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] Obsession
+  [teste falhou] Project Hail Mary
   [teste falhou] The Grinch
-Links testados: 40 | ok: 35 | falhas: 5
-  [falhou teste] The Odyssey - fora da lista nesta rodada (1/3)
-  [falhou teste] 'Tis So Sweet - fora da lista nesta rodada (1/3)
-  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (1/3)
-  [falhou teste] Obsession - fora da lista nesta rodada (1/3)
-  [falhou teste] The Grinch - fora da lista nesta rodada (1/3)
-  [removido] A Real Pain (sumiu 3 rodadas)
-  [removido] Saltburn (sumiu 3 rodadas)
-  [removido] If I Had Legs I'd Kick You (sumiu 3 rodadas)
-  [removido] Ready or Not 2: Here I Come (sumiu 3 rodadas)
-  [removido] Man of Steel (sumiu 3 rodadas)
-  [removido] Baby Driver (sumiu 3 rodadas)
+  [teste falhou] The Polar Express
+  [teste falhou] The Santa Clause
+Links testados: 40 | ok: 32 | falhas: 8
+  [falhou teste] Dune - fora da lista nesta rodada (1/3)
+  [falhou teste] Elf - fora da lista nesta rodada (1/3)
+  [falhou teste] Clayface - fora da lista nesta rodada (1/3)
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (2/3)
+  [falhou teste] Project Hail Mary - fora da lista nesta rodada (1/3)
+  [falhou teste] The Grinch - fora da lista nesta rodada (2/3)
+  [falhou teste] The Polar Express - fora da lista nesta rodada (1/3)
+  [falhou teste] The Santa Clause - fora da lista nesta rodada (1/3)
+  [removido] Holiday Ever After: A Disney World Wish Come True (sumiu 3 rodadas)
+  [removido] Ready or Not (sumiu 3 rodadas)
+  [removido] Pitch Perfect (sumiu 3 rodadas)
+  [removido] Now You See Me (sumiu 3 rodadas)
+  [removido] Warfare (sumiu 3 rodadas)
+  [removido] Barry Lyndon (sumiu 3 rodadas)
+  [removido] Novocaine (sumiu 3 rodadas)
+  [removido] True Romance (sumiu 3 rodadas)
+  [removido] Lock, Stock and Two Smoking Barrels (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 598  |  Categorias: 14  |  Fontes: {'fenix': 583, '?': 15}
-   - Animação                     34
-   - Aventura                     57
-   - Ação                         180
-   - Comédia                      95
-   - Crime                        56
+Filmes: 589  |  Categorias: 14  |  Fontes: {'fenix': 580, '?': 9}
+   - Animação                     33
+   - Aventura                     55
+   - Ação                         178
+   - Comédia                      90
+   - Crime                        54
    - Documentário                 7
-   - Drama                        96
+   - Drama                        99
    - Fantasia                     4
    - Ficção científica            2
    - História                     39
