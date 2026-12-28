@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 597 filmes.
+Estado anterior: 593 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -13,16 +13,16 @@ Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
 Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=0 -> total 50
   cinemeta skip=50 -> total 100
-  cinemeta skip=100 -> total 150
-  cinemeta skip=150 -> total 199
-  cinemeta skip=200 -> total 249
-  cinemeta skip=250 -> total 296
-  cinemeta skip=300 -> total 346
-  cinemeta skip=350 -> total 396
-  cinemeta skip=400 -> total 446
-  cinemeta skip=450 -> total 496
-  cinemeta skip=500 -> total 546
-  cinemeta skip=550 -> total 594
+  cinemeta skip=100 -> total 149
+  cinemeta skip=150 -> total 198
+  cinemeta skip=200 -> total 247
+  cinemeta skip=250 -> total 294
+  cinemeta skip=300 -> total 343
+  cinemeta skip=350 -> total 393
+  cinemeta skip=400 -> total 443
+  cinemeta skip=450 -> total 493
+  cinemeta skip=500 -> total 542
+  cinemeta skip=550 -> total 590
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,42 +31,41 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 588
-Resolvendo streams de 12 filmes (audio: dublado)...
+Links reaproveitados do estado: 578
+Resolvendo streams de 22 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
-  ... 12/12 (com link: 0)
-Filmes com link escolhido: 0 / 12  (fontes: {})
+  ... 22/22 (com link: 9)
+Filmes com link escolhido: 9 / 22  (fontes: {'fenix': 9})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] The Odyssey
   [teste falhou] Home Alone
-  [teste falhou] 'Tis So Sweet
-  [teste falhou] Wildwood
   [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] The Grinch
+  [teste falhou] Resident Evil
+  [teste falhou] Thunderbolts*
   [teste falhou] The Santa Clause
-Links testados: 40 | ok: 33 | falhas: 7
-  [falhou teste] The Odyssey - fora da lista nesta rodada (1/3)
-  [falhou teste] Home Alone - fora da lista nesta rodada (1/3)
-  [falhou teste] 'Tis So Sweet - fora da lista nesta rodada (1/3)
-  [falhou teste] Wildwood - fora da lista nesta rodada (1/3)
-  [removido] The Only Living Pickpocket in New York (3 falhas)
-  [removido] The Grinch (3 falhas)
-  [falhou teste] The Santa Clause - fora da lista nesta rodada (2/3)
-  [removido] The Only Living Pickpocket in New York (sumiu 3 rodadas)
-  [removido] The Grinch (sumiu 3 rodadas)
-  [removido] Oldboy (sumiu 3 rodadas)
-  [removido] The Lost City (sumiu 3 rodadas)
+Links testados: 40 | ok: 35 | falhas: 5
+  [falhou teste] Home Alone - fora da lista nesta rodada (2/3)
+  [falhou teste] The Only Living Pickpocket in New York - fora da lista nesta rodada (1/3)
+  [falhou teste] Resident Evil - fora da lista nesta rodada (1/3)
+  [falhou teste] Thunderbolts* - fora da lista nesta rodada (1/3)
+  [removido] The Santa Clause (3 falhas)
+  [removido] The Santa Clause (sumiu 3 rodadas)
+  [removido] The Muppet Show (sumiu 3 rodadas)
+  [removido] Holes (sumiu 3 rodadas)
+  [removido] Mars Attacks! (sumiu 3 rodadas)
+  [removido] A Bridge Too Far (sumiu 3 rodadas)
+  [removido] The King (sumiu 3 rodadas)
+  [removido] The Little Things (sumiu 3 rodadas)
+  [removido] The Inventor: Out for Blood in Silicon Valley (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 588  |  Categorias: 14  |  Fontes: {'fenix': 581, '?': 7}
-   - Animação                     33
+Filmes: 590  |  Categorias: 14  |  Fontes: {'fenix': 582, '?': 8}
+   - Animação                     35
    - Aventura                     57
-   - Ação                         176
-   - Comédia                      89
-   - Crime                        54
-   - Documentário                 7
+   - Ação                         179
+   - Comédia                      88
+   - Crime                        53
+   - Documentário                 6
    - Drama                        98
    - Fantasia                     4
    - Ficção científica            2
