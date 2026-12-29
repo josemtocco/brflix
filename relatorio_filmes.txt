@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 602 filmes.
+Estado anterior: 605 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -11,18 +11,18 @@ Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   [aviso] BRFLIX catalogo sem resposta apos varias tentativas.
 [aviso] Catalogo BRFLIX vazio/bloqueado (Cloudflare/geo).
 Fallback: catalogo Cinemeta (publico)...
-  cinemeta skip=0 -> total 50
-  cinemeta skip=50 -> total 100
-  cinemeta skip=100 -> total 150
+  cinemeta skip=0 -> total 49
+  cinemeta skip=50 -> total 99
+  cinemeta skip=100 -> total 149
   cinemeta skip=150 -> total 199
   cinemeta skip=200 -> total 249
-  cinemeta skip=250 -> total 296
+  cinemeta skip=250 -> total 297
   cinemeta skip=300 -> total 346
   cinemeta skip=350 -> total 396
-  cinemeta skip=400 -> total 446
-  cinemeta skip=450 -> total 496
-  cinemeta skip=500 -> total 546
-  cinemeta skip=550 -> total 594
+  cinemeta skip=400 -> total 445
+  cinemeta skip=450 -> total 494
+  cinemeta skip=500 -> total 544
+  cinemeta skip=550 -> total 592
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,44 +31,64 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 582
-Resolvendo streams de 18 filmes (audio: dublado)...
+Links reaproveitados do estado: 581
+Resolvendo streams de 19 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (12) -> sigo apenas com FenixFlix nesta execucao.
-  ... 18/18 (com link: 5)
-Filmes com link escolhido: 5 / 18  (fontes: {'fenix': 5})
+  ... 19/19 (com link: 5)
+Filmes com link escolhido: 5 / 19  (fontes: {'fenix': 5})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Dune: Part Two
-  [teste falhou] Love Actually
-  [teste falhou] Wildwood
-  [teste falhou] The Only Living Pickpocket in New York
-  [teste falhou] Home Alone 2: Lost in New York
-Links testados: 39 | ok: 34 | falhas: 5
-  [falhou teste] Dune: Part Two - fora da lista nesta rodada (1/3)
-  [falhou teste] Love Actually - fora da lista nesta rodada (1/3)
-  [falhou teste] Wildwood - fora da lista nesta rodada (1/3)
-  [removido] The Only Living Pickpocket in New York (3 falhas)
-  [falhou teste] Home Alone 2: Lost in New York - fora da lista nesta rodada (1/3)
-  [removido] The Only Living Pickpocket in New York (sumiu 3 rodadas)
-  [removido] The Last Samurai (sumiu 3 rodadas)
+  [teste falhou] The Odyssey
+  [teste falhou] Verity
+  [teste falhou] Once Upon a Time in... Hollywood
+  [teste falhou] Elf
+  [teste falhou] 'Tis So Sweet
+  [teste falhou] Avengers: Endgame
+  [teste falhou] Club Kid
+  [teste falhou] Resident Evil
+  [teste falhou] Scrooged
+  [teste falhou] The Holdovers
+  [teste falhou] The Bodyguard
+Links testados: 40 | ok: 29 | falhas: 11
+  [falhou teste] The Odyssey - fora da lista nesta rodada (1/3)
+  [falhou teste] Verity - fora da lista nesta rodada (1/3)
+  [falhou teste] Once Upon a Time in... Hollywood - fora da lista nesta rodada (1/3)
+  [falhou teste] Elf - fora da lista nesta rodada (1/3)
+  [falhou teste] 'Tis So Sweet - fora da lista nesta rodada (1/3)
+  [falhou teste] Avengers: Endgame - fora da lista nesta rodada (1/3)
+  [falhou teste] Club Kid - fora da lista nesta rodada (1/3)
+  [falhou teste] Resident Evil - fora da lista nesta rodada (1/3)
+  [falhou teste] Scrooged - fora da lista nesta rodada (1/3)
+  [falhou teste] The Holdovers - fora da lista nesta rodada (1/3)
+  [falhou teste] The Bodyguard - fora da lista nesta rodada (1/3)
+  [removido] The Secret Life of Bees (sumiu 3 rodadas)
+  [removido] A Knight's Tale (sumiu 3 rodadas)
+  [removido] Sonic the Hedgehog (sumiu 3 rodadas)
+  [removido] The Great Gatsby (sumiu 3 rodadas)
+  [removido] The Killer (sumiu 3 rodadas)
+  [removido] Men in Black 3 (sumiu 3 rodadas)
+  [removido] Seven Psychopaths (sumiu 3 rodadas)
+  [removido] Baby Driver (sumiu 3 rodadas)
+  [removido] Spotlight (sumiu 3 rodadas)
+  [removido] American Made (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 601  |  Categorias: 14  |  Fontes: {'fenix': 582, '?': 19}
-   - Animação                     35
-   - Aventura                     58
-   - Ação                         184
-   - Comédia                      91
+Filmes: 589  |  Categorias: 14  |  Fontes: {'fenix': 575, '?': 14}
+   - Animação                     36
+   - Aventura                     59
+   - Ação                         177
+   - Comédia                      86
    - Crime                        54
    - Documentário                 6
-   - Drama                        99
+   - Drama                        98
    - Fantasia                     4
-   - Ficção científica            2
-   - História                     39
-   - Mistério                     5
+   - Ficção científica            3
+   - História                     38
+   - Mistério                     4
    - Romance                      1
    - Suspense                     1
    - Terror                       22
