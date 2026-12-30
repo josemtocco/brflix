@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 600 filmes.
+Estado anterior: 595 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -14,15 +14,15 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=0 -> total 49
   cinemeta skip=50 -> total 99
   cinemeta skip=100 -> total 149
-  cinemeta skip=150 -> total 199
-  cinemeta skip=200 -> total 249
-  cinemeta skip=250 -> total 297
-  cinemeta skip=300 -> total 346
-  cinemeta skip=350 -> total 396
-  cinemeta skip=400 -> total 446
-  cinemeta skip=450 -> total 496
-  cinemeta skip=500 -> total 546
-  cinemeta skip=550 -> total 594
+  cinemeta skip=150 -> total 197
+  cinemeta skip=200 -> total 245
+  cinemeta skip=250 -> total 291
+  cinemeta skip=300 -> total 339
+  cinemeta skip=350 -> total 388
+  cinemeta skip=400 -> total 438
+  cinemeta skip=450 -> total 488
+  cinemeta skip=500 -> total 538
+  cinemeta skip=550 -> total 584
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,58 +31,56 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 585
-Resolvendo streams de 15 filmes (audio: dublado)...
+Links reaproveitados do estado: 578
+Resolvendo streams de 22 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  ... 15/15 (com link: 3)
-Filmes com link escolhido: 3 / 15  (fontes: {'fenix': 3})
+  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
+  ... 22/22 (com link: 10)
+Filmes com link escolhido: 10 / 22  (fontes: {'fenix': 10})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Dune
-  [teste falhou] Home Alone
-  [teste falhou] The Odyssey
   [teste falhou] Verity
   [teste falhou] Once Upon a Time in... Hollywood
   [teste falhou] The Holiday
-  [teste falhou] Ebenezer
   [teste falhou] Avengers: Endgame
   [teste falhou] Club Kid
   [teste falhou] Resident Evil
   [teste falhou] Scrooged
   [teste falhou] The Holdovers
   [teste falhou] The Bodyguard
-Links testados: 40 | ok: 27 | falhas: 13
-  [falhou teste] Dune - fora da lista nesta rodada (1/3)
-  [falhou teste] Home Alone - fora da lista nesta rodada (1/3)
-  [falhou teste] The Odyssey - fora da lista nesta rodada (2/3)
-  [falhou teste] Verity - fora da lista nesta rodada (2/3)
-  [falhou teste] Once Upon a Time in... Hollywood - fora da lista nesta rodada (2/3)
-  [falhou teste] The Holiday - fora da lista nesta rodada (1/3)
-  [falhou teste] Ebenezer - fora da lista nesta rodada (1/3)
-  [falhou teste] Avengers: Endgame - fora da lista nesta rodada (2/3)
-  [falhou teste] Club Kid - fora da lista nesta rodada (2/3)
-  [falhou teste] Resident Evil - fora da lista nesta rodada (2/3)
-  [falhou teste] Scrooged - fora da lista nesta rodada (2/3)
-  [falhou teste] The Holdovers - fora da lista nesta rodada (2/3)
-  [falhou teste] The Bodyguard - fora da lista nesta rodada (2/3)
-  [removido] Nobody 2 (sumiu 3 rodadas)
-  [removido] Jean-Michel Basquiat (sumiu 3 rodadas)
-  [removido] V for Vendetta (sumiu 3 rodadas)
-  [removido] Spider-Man 2 (sumiu 3 rodadas)
-  [removido] Saltburn (sumiu 3 rodadas)
-  [removido] If I Had Legs I'd Kick You (sumiu 3 rodadas)
-  [removido] Ready or Not 2: Here I Come (sumiu 3 rodadas)
-  [removido] Man of Steel (sumiu 3 rodadas)
+Links testados: 40 | ok: 31 | falhas: 9
+  [removido] Verity (3 falhas)
+  [removido] Once Upon a Time in... Hollywood (3 falhas)
+  [falhou teste] The Holiday - fora da lista nesta rodada (2/3)
+  [removido] Avengers: Endgame (3 falhas)
+  [removido] Club Kid (3 falhas)
+  [removido] Resident Evil (3 falhas)
+  [removido] Scrooged (3 falhas)
+  [removido] The Holdovers (3 falhas)
+  [removido] The Bodyguard (3 falhas)
+  [removido] Verity (sumiu 3 rodadas)
+  [removido] Once Upon a Time in... Hollywood (sumiu 3 rodadas)
+  [removido] Avengers: Endgame (sumiu 3 rodadas)
+  [removido] Club Kid (sumiu 3 rodadas)
+  [removido] Resident Evil (sumiu 3 rodadas)
+  [removido] Scrooged (sumiu 3 rodadas)
+  [removido] The Holdovers (sumiu 3 rodadas)
+  [removido] The Bodyguard (sumiu 3 rodadas)
+  [removido] Archangel (sumiu 3 rodadas)
+  [removido] Parasite (sumiu 3 rodadas)
+  [removido] Blue Is the Warmest Colour (sumiu 3 rodadas)
+  [removido] Over Your Dead Body (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 582  |  Categorias: 14  |  Fontes: {'fenix': 575, '?': 7}
+Filmes: 592  |  Categorias: 14  |  Fontes: {'fenix': 579, '?': 13}
    - Animação                     37
-   - Aventura                     59
-   - Ação                         172
-   - Comédia                      84
+   - Aventura                     60
+   - Ação                         177
+   - Comédia                      86
    - Crime                        55
-   - Documentário                 5
-   - Drama                        97
+   - Documentário                 6
+   - Drama                        98
    - Fantasia                     4
    - Ficção científica            3
    - História                     38
