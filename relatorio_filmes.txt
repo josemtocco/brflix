@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 593 filmes.
+Estado anterior: 605 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -16,13 +16,13 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=100 -> total 149
   cinemeta skip=150 -> total 198
   cinemeta skip=200 -> total 248
-  cinemeta skip=250 -> total 296
+  cinemeta skip=250 -> total 295
   cinemeta skip=300 -> total 345
   cinemeta skip=350 -> total 395
   cinemeta skip=400 -> total 445
   cinemeta skip=450 -> total 495
   cinemeta skip=500 -> total 545
-  cinemeta skip=550 -> total 590
+  cinemeta skip=550 -> total 594
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,44 +31,35 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 574
-Resolvendo streams de 26 filmes (audio: dublado)...
+Links reaproveitados do estado: 577
+Resolvendo streams de 23 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
-  [brflix] 403 repetido (12) -> sigo apenas com FenixFlix nesta execucao.
-  ... 25/26 (com link: 14)
-  ... 26/26 (com link: 14)
-Filmes com link escolhido: 14 / 26  (fontes: {'fenix': 14})
+  ... 23/23 (com link: 10)
+Filmes com link escolhido: 10 / 23  (fontes: {'fenix': 10})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Love Actually
-  [teste falhou] Harry Potter and the Sorcerer's Stone
-  [teste falhou] The Holiday
-Links testados: 40 | ok: 37 | falhas: 3
-  [falhou teste] Love Actually - fora da lista nesta rodada (1/3)
-  [falhou teste] Harry Potter and the Sorcerer's Stone - fora da lista nesta rodada (1/3)
-  [removido] The Holiday (3 falhas)
-  [removido] The Holiday (sumiu 3 rodadas)
-  [removido] A Deadly Affair: The Pamela Smart Story (sumiu 3 rodadas)
+  [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
+Links testados: 28 | ok: 28 | falhas: 0
+  [removido] In Waves (sumiu 3 rodadas)
+  [removido] The Rivals of Amziah King (sumiu 3 rodadas)
+  [removido] Godzilla Minus One (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 603  |  Categorias: 14  |  Fontes: {'fenix': 585, '?': 18}
+Filmes: 612  |  Categorias: 14  |  Fontes: {'fenix': 587, '?': 25}
    - Animação                     37
-   - Aventura                     60
-   - Ação                         179
-   - Comédia                      92
+   - Aventura                     61
+   - Ação                         180
+   - Comédia                      95
    - Crime                        57
    - Documentário                 5
-   - Drama                        98
-   - Fantasia                     4
+   - Drama                        99
+   - Fantasia                     5
    - Ficção científica            3
-   - História                     40
+   - História                     41
    - Mistério                     4
    - Romance                      1
    - Suspense                     1
-   - Terror                       22
+   - Terror                       23
 ================================================================
 SS IPTV: tamanho dos blocos -> Medio (a lista ja traz #EXTSIZE:medium)
 ================================================================
