@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 595 filmes.
+Estado anterior: 593 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -14,15 +14,15 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=0 -> total 49
   cinemeta skip=50 -> total 99
   cinemeta skip=100 -> total 149
-  cinemeta skip=150 -> total 197
-  cinemeta skip=200 -> total 245
-  cinemeta skip=250 -> total 291
-  cinemeta skip=300 -> total 339
-  cinemeta skip=350 -> total 388
-  cinemeta skip=400 -> total 438
-  cinemeta skip=450 -> total 488
-  cinemeta skip=500 -> total 538
-  cinemeta skip=550 -> total 584
+  cinemeta skip=150 -> total 198
+  cinemeta skip=200 -> total 248
+  cinemeta skip=250 -> total 296
+  cinemeta skip=300 -> total 345
+  cinemeta skip=350 -> total 395
+  cinemeta skip=400 -> total 445
+  cinemeta skip=450 -> total 495
+  cinemeta skip=500 -> total 545
+  cinemeta skip=550 -> total 590
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,59 +31,40 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 578
-Resolvendo streams de 22 filmes (audio: dublado)...
+Links reaproveitados do estado: 574
+Resolvendo streams de 26 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
   [brflix] 403 repetido (10) -> sigo apenas com FenixFlix nesta execucao.
-  ... 22/22 (com link: 10)
-Filmes com link escolhido: 10 / 22  (fontes: {'fenix': 10})
+  [brflix] 403 repetido (11) -> sigo apenas com FenixFlix nesta execucao.
+  [brflix] 403 repetido (12) -> sigo apenas com FenixFlix nesta execucao.
+  ... 25/26 (com link: 14)
+  ... 26/26 (com link: 14)
+Filmes com link escolhido: 14 / 26  (fontes: {'fenix': 14})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Verity
-  [teste falhou] Once Upon a Time in... Hollywood
+  [teste falhou] Love Actually
+  [teste falhou] Harry Potter and the Sorcerer's Stone
   [teste falhou] The Holiday
-  [teste falhou] Avengers: Endgame
-  [teste falhou] Club Kid
-  [teste falhou] Resident Evil
-  [teste falhou] Scrooged
-  [teste falhou] The Holdovers
-  [teste falhou] The Bodyguard
-Links testados: 40 | ok: 31 | falhas: 9
-  [removido] Verity (3 falhas)
-  [removido] Once Upon a Time in... Hollywood (3 falhas)
-  [falhou teste] The Holiday - fora da lista nesta rodada (2/3)
-  [removido] Avengers: Endgame (3 falhas)
-  [removido] Club Kid (3 falhas)
-  [removido] Resident Evil (3 falhas)
-  [removido] Scrooged (3 falhas)
-  [removido] The Holdovers (3 falhas)
-  [removido] The Bodyguard (3 falhas)
-  [removido] Verity (sumiu 3 rodadas)
-  [removido] Once Upon a Time in... Hollywood (sumiu 3 rodadas)
-  [removido] Avengers: Endgame (sumiu 3 rodadas)
-  [removido] Club Kid (sumiu 3 rodadas)
-  [removido] Resident Evil (sumiu 3 rodadas)
-  [removido] Scrooged (sumiu 3 rodadas)
-  [removido] The Holdovers (sumiu 3 rodadas)
-  [removido] The Bodyguard (sumiu 3 rodadas)
-  [removido] Archangel (sumiu 3 rodadas)
-  [removido] Parasite (sumiu 3 rodadas)
-  [removido] Blue Is the Warmest Colour (sumiu 3 rodadas)
-  [removido] Over Your Dead Body (sumiu 3 rodadas)
+Links testados: 40 | ok: 37 | falhas: 3
+  [falhou teste] Love Actually - fora da lista nesta rodada (1/3)
+  [falhou teste] Harry Potter and the Sorcerer's Stone - fora da lista nesta rodada (1/3)
+  [removido] The Holiday (3 falhas)
+  [removido] The Holiday (sumiu 3 rodadas)
+  [removido] A Deadly Affair: The Pamela Smart Story (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 592  |  Categorias: 14  |  Fontes: {'fenix': 579, '?': 13}
+Filmes: 603  |  Categorias: 14  |  Fontes: {'fenix': 585, '?': 18}
    - Animação                     37
    - Aventura                     60
-   - Ação                         177
-   - Comédia                      86
-   - Crime                        55
-   - Documentário                 6
+   - Ação                         179
+   - Comédia                      92
+   - Crime                        57
+   - Documentário                 5
    - Drama                        98
    - Fantasia                     4
    - Ficção científica            3
-   - História                     38
+   - História                     40
    - Mistério                     4
    - Romance                      1
    - Suspense                     1
