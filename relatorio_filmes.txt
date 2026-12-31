@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 605 filmes.
+Estado anterior: 612 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -14,15 +14,15 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=0 -> total 49
   cinemeta skip=50 -> total 99
   cinemeta skip=100 -> total 149
-  cinemeta skip=150 -> total 198
-  cinemeta skip=200 -> total 248
-  cinemeta skip=250 -> total 295
-  cinemeta skip=300 -> total 345
-  cinemeta skip=350 -> total 395
-  cinemeta skip=400 -> total 445
-  cinemeta skip=450 -> total 495
-  cinemeta skip=500 -> total 545
-  cinemeta skip=550 -> total 594
+  cinemeta skip=150 -> total 194
+  cinemeta skip=200 -> total 243
+  cinemeta skip=250 -> total 288
+  cinemeta skip=300 -> total 338
+  cinemeta skip=350 -> total 384
+  cinemeta skip=400 -> total 432
+  cinemeta skip=450 -> total 480
+  cinemeta skip=500 -> total 529
+  cinemeta skip=550 -> total 578
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,32 +31,39 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 577
-Resolvendo streams de 23 filmes (audio: dublado)...
+Links reaproveitados do estado: 564
+Resolvendo streams de 36 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  ... 23/23 (com link: 10)
-Filmes com link escolhido: 10 / 23  (fontes: {'fenix': 10})
+  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
+  ... 25/36 (com link: 11)
+  ... 36/36 (com link: 18)
+Filmes com link escolhido: 18 / 36  (fontes: {'fenix': 18})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
   [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
-Links testados: 28 | ok: 28 | falhas: 0
-  [removido] In Waves (sumiu 3 rodadas)
-  [removido] The Rivals of Amziah King (sumiu 3 rodadas)
-  [removido] Godzilla Minus One (sumiu 3 rodadas)
+Links testados: 39 | ok: 39 | falhas: 0
+  [removido] Coherence (sumiu 3 rodadas)
+  [removido] Office Space (sumiu 3 rodadas)
+  [removido] A Complete Unknown (sumiu 3 rodadas)
+  [removido] The Star (sumiu 3 rodadas)
+  [removido] Sonic the Hedgehog 3 (sumiu 3 rodadas)
+  [removido] The Secret in Their Eyes (sumiu 3 rodadas)
+  [removido] Black Swan (sumiu 3 rodadas)
+  [removido] Jean-Michel Basquiat (sumiu 3 rodadas)
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 612  |  Categorias: 14  |  Fontes: {'fenix': 587, '?': 25}
-   - Animação                     37
-   - Aventura                     61
-   - Ação                         180
-   - Comédia                      95
-   - Crime                        57
-   - Documentário                 5
-   - Drama                        99
+Filmes: 622  |  Categorias: 14  |  Fontes: {'fenix': 582, '?': 40}
+   - Animação                     36
+   - Aventura                     63
+   - Ação                         186
+   - Comédia                      98
+   - Crime                        58
+   - Documentário                 4
+   - Drama                        101
    - Fantasia                     5
    - Ficção científica            3
-   - História                     41
-   - Mistério                     4
+   - História                     40
+   - Mistério                     3
    - Romance                      1
    - Suspense                     1
    - Terror                       23
