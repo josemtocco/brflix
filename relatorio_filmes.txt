@@ -3,7 +3,7 @@ BRFLIX - Gerador M3U de FILMES (VOD) -> SS IPTV
 Fonte do catalogo: https://brflix.lat/#/
 Teste de reproducao: True | ffprobe: True
 ================================================================
-Estado anterior: 587 filmes.
+Estado anterior: 593 filmes.
 Generos BRFLIX indisponiveis; usando mapa padrao TMDB.
   tentando variante de query 2...
   tentando endpoint alternativo /tmdb-cached/movie/popular? ...
@@ -16,13 +16,13 @@ Fallback: catalogo Cinemeta (publico)...
   cinemeta skip=100 -> total 149
   cinemeta skip=150 -> total 199
   cinemeta skip=200 -> total 248
-  cinemeta skip=250 -> total 297
-  cinemeta skip=300 -> total 347
-  cinemeta skip=350 -> total 396
-  cinemeta skip=400 -> total 445
-  cinemeta skip=450 -> total 495
-  cinemeta skip=500 -> total 545
-  cinemeta skip=550 -> total 595
+  cinemeta skip=250 -> total 294
+  cinemeta skip=300 -> total 343
+  cinemeta skip=350 -> total 391
+  cinemeta skip=400 -> total 440
+  cinemeta skip=450 -> total 490
+  cinemeta skip=500 -> total 540
+  cinemeta skip=550 -> total 590
   cinemeta skip=600 -> total 600
 Cinemeta: 600 filmes
 Filmes disponiveis no catalogo: 600
@@ -31,27 +31,26 @@ Buscando detalhes e imdb_id de 600 filmes...
   ... detalhes 300/600
   ... detalhes 450/600
   ... detalhes 600/600
-Links reaproveitados do estado: 580
-Resolvendo streams de 20 filmes (audio: dublado)...
+Links reaproveitados do estado: 581
+Resolvendo streams de 19 filmes (audio: dublado)...
   [brflix] 403 repetido (8) -> sigo apenas com FenixFlix nesta execucao.
-  ... 20/20 (com link: 6)
-Filmes com link escolhido: 6 / 20  (fontes: {'fenix': 6})
+  [brflix] 403 repetido (9) -> sigo apenas com FenixFlix nesta execucao.
+  ... 19/19 (com link: 6)
+Filmes com link escolhido: 6 / 19  (fontes: {'fenix': 6})
 Resolvedor BRFLIX ativo nesta execucao: nao (usado FenixFlix)
 Testando ate 40 links nesta rodada (ritmo lento anti-bloqueio)...
-  [teste falhou] Love Actually
   [aviso] servidor de streams pediu pausa (anti-abuso). Validacao adiada para a proxima rodada; nenhum filme foi penalizado.
-Links testados: 34 | ok: 33 | falhas: 1
-  [falhou teste] Love Actually - fora da lista nesta rodada (1/3)
+Links testados: 31 | ok: 31 | falhas: 0
 ----------------------------------------------------------------
 Lista: /home/runner/work/brflix/brflix/playlists/brflix.m3u
-Filmes: 592  |  Categorias: 14  |  Fontes: {'fenix': 585, '?': 7}
-   - Animação                     36
+Filmes: 599  |  Categorias: 14  |  Fontes: {'fenix': 587, '?': 12}
+   - Animação                     37
    - Aventura                     60
-   - Ação                         176
-   - Comédia                      91
-   - Crime                        54
+   - Ação                         178
+   - Comédia                      92
+   - Crime                        56
    - Documentário                 4
-   - Drama                        96
+   - Drama                        97
    - Fantasia                     5
    - Ficção científica            3
    - História                     38
